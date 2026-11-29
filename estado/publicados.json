@@ -27498,7 +27498,28 @@
         "em": "2026-11-29T14:01:42.999Z",
         "erro": null
       }
+    },
+    "carrossel-vaidarquanto-precos-subindo-2026-11-29": {
+      "instagram": {
+        "status": "ok",
+        "id": "18125244820929383",
+        "url": "https://www.instagram.com/p/18125244820929383",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "vaidarquanto",
+        "temaId": "precos-subindo",
+        "landingUrl": "https://vaidarquanto.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-11",
+          "content": "carrossel-vaidarquanto-precos-subindo"
+        },
+        "em": "2026-11-29T16:01:48.882Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-11-29T14:01:42.999Z"
+  "atualizadoEm": "2026-11-29T16:01:48.882Z"
 }

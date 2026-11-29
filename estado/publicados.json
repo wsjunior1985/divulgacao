@@ -27419,7 +27419,28 @@
         "em": "2026-11-29T11:01:37.738Z",
         "erro": null
       }
+    },
+    "carrossel-aieat-consistencia-2026-11-29": {
+      "instagram": {
+        "status": "ok",
+        "id": "17959312836318135",
+        "url": "https://www.instagram.com/p/17959312836318135",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "aieat",
+        "temaId": "consistencia",
+        "landingUrl": "https://aieat.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-11",
+          "content": "carrossel-aieat-consistencia"
+        },
+        "em": "2026-11-29T12:02:06.742Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-11-29T11:01:37.738Z"
+  "atualizadoEm": "2026-11-29T12:02:06.742Z"
 }

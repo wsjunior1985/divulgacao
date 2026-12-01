@@ -28672,7 +28672,65 @@
         "em": "2026-12-01T17:07:08.527Z",
         "erro": null
       }
+    },
+    "100011-papelzinho-natal-amigo-da-onca": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122129057601435454",
+        "url": "https://www.facebook.com/1293634587162251_122129057601435454",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-papelzinho-natal-amigo-da-onca-c12501-v0",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-papelzinho-natal-amigo-da-onca-c12501-v0"
+        },
+        "em": "2026-12-01T18:31:42.573Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18118353370848748",
+        "url": "https://www.threads.net/@me/post/18118353370848748",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-papelzinho-natal-amigo-da-onca-c12501-v0",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-papelzinho-natal-amigo-da-onca-c12501-v0"
+        },
+        "em": "2026-12-01T18:32:21.884Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n3muzpiv342h",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n3muzpiv342h",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-papelzinho-natal-amigo-da-onca-c12501-v0",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-papelzinho-natal-amigo-da-onca-c12501-v0"
+        },
+        "em": "2026-12-01T18:32:23.515Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b0f12b9beceb189cf842548",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-papelzinho-natal-amigo-da-onca-c12501-v0",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-papelzinho-natal-amigo-da-onca-c12501-v0"
+        },
+        "em": "2026-12-01T18:32:26.150Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-01T17:07:08.527Z"
+  "atualizadoEm": "2026-12-01T18:32:26.150Z"
 }

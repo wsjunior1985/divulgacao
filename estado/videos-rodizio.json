@@ -3886,7 +3886,88 @@
         },
         "em": "2026-12-01T15:02:51.676Z"
       }
+    },
+    "2026-12-01-p1-voutrocar-1": {
+      "instagram": {
+        "status": "ok",
+        "id": "18135594412684937",
+        "url": "https://www.instagram.com/reel/18135594412684937",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-voutrocar-1",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-voutrocar-1"
+        },
+        "em": "2026-12-01T22:01:32.139Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1467484151490638",
+        "url": "https://www.facebook.com/1467484151490638",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-voutrocar-1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-voutrocar-1"
+        },
+        "em": "2026-12-01T22:01:42.012Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18105021242564075",
+        "url": "https://www.threads.net/@me/post/18105021242564075",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-voutrocar-1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-voutrocar-1"
+        },
+        "em": "2026-12-01T22:02:17.954Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n3naret57w2j",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n3naret57w2j",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-voutrocar-1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-voutrocar-1"
+        },
+        "em": "2026-12-01T22:02:29.636Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b0f43f7f77e1a4f4a86e957",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-voutrocar-1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-voutrocar-1"
+        },
+        "em": "2026-12-01T22:02:31.426Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "YUcskYWq8e0",
+        "url": "https://www.youtube.com/shorts/YUcskYWq8e0",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-voutrocar-1",
+        "privacidade": "public",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-voutrocar-1"
+        },
+        "em": "2026-12-01T22:02:35.100Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-01T15:02:51.676Z"
+  "atualizadoEm": "2026-12-01T22:02:35.100Z"
 }

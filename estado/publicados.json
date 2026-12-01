@@ -28593,7 +28593,28 @@
         "em": "2026-12-01T14:01:53.133Z",
         "erro": null
       }
+    },
+    "carrossel-voutrocar-sem-cadastro-gratis-2026-12-01": {
+      "instagram": {
+        "status": "ok",
+        "id": "18091969994296973",
+        "url": "https://www.instagram.com/p/18091969994296973",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "voutrocar",
+        "temaId": "sem-cadastro-gratis",
+        "landingUrl": "https://voutrocar.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-voutrocar-sem-cadastro-gratis"
+        },
+        "em": "2026-12-01T16:02:09.082Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-01T14:01:53.133Z"
+  "atualizadoEm": "2026-12-01T16:02:09.082Z"
 }

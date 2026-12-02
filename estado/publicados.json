@@ -28888,7 +28888,65 @@
         "em": "2026-12-01T23:04:43.958Z",
         "erro": null
       }
+    },
+    "740-barbarizando-equipe": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122129086545435454",
+        "url": "https://www.facebook.com/1293634587162251_122129086545435454",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-barbarizando-equipe-c6-v2",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-barbarizando-equipe-c6-v2"
+        },
+        "em": "2026-12-02T00:01:35.116Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18140778391778726",
+        "url": "https://www.threads.net/@me/post/18140778391778726",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-barbarizando-equipe-c6-v2",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-barbarizando-equipe-c6-v2"
+        },
+        "em": "2026-12-02T00:02:11.806Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n3nhhipdbt2h",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n3nhhipdbt2h",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-barbarizando-equipe-c6-v2",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-barbarizando-equipe-c6-v2"
+        },
+        "em": "2026-12-02T00:02:14.156Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b0f6008f77e1a4f4a942148",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-barbarizando-equipe-c6-v2",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-barbarizando-equipe-c6-v2"
+        },
+        "em": "2026-12-02T00:02:16.560Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-01T23:04:43.958Z"
+  "atualizadoEm": "2026-12-02T00:02:16.560Z"
 }

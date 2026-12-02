@@ -29357,7 +29357,28 @@
         "em": "2026-12-02T20:08:21.541Z",
         "erro": null
       }
+    },
+    "carrossel-vaidarquanto-susto-no-caixa-2026-12-02": {
+      "instagram": {
+        "status": "ok",
+        "id": "18362192155170610",
+        "url": "https://www.instagram.com/p/18362192155170610",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "vaidarquanto",
+        "temaId": "susto-no-caixa",
+        "landingUrl": "https://vaidarquanto.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-vaidarquanto-susto-no-caixa"
+        },
+        "em": "2026-12-02T21:09:00.921Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-02T20:08:21.541Z"
+  "atualizadoEm": "2026-12-02T21:09:00.921Z"
 }

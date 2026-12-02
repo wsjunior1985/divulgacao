@@ -29278,7 +29278,28 @@
         "em": "2026-12-02T18:32:06.135Z",
         "erro": null
       }
+    },
+    "carrossel-aieat-foto-do-prato-2026-12-02": {
+      "instagram": {
+        "status": "ok",
+        "id": "18134745757873178",
+        "url": "https://www.instagram.com/p/18134745757873178",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "aieat",
+        "temaId": "foto-do-prato",
+        "landingUrl": "https://aieat.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-aieat-foto-do-prato"
+        },
+        "em": "2026-12-02T19:02:37.688Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-02T18:32:06.135Z"
+  "atualizadoEm": "2026-12-02T19:02:37.688Z"
 }

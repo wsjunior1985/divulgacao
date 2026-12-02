@@ -4049,7 +4049,89 @@
         },
         "em": "2026-12-02T15:03:12.490Z"
       }
+    },
+    "2026-12-02-p1-barbarizando-2": {
+      "instagram": {
+        "status": "ok",
+        "id": "18132080638861878",
+        "url": "https://www.instagram.com/reel/18132080638861878",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-02T22:01:38.703Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1127534273514981",
+        "url": "https://www.facebook.com/1127534273514981",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-02T22:01:45.830Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18109465853128741",
+        "url": "https://www.threads.net/@me/post/18109465853128741",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-02T22:02:16.953Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n3prabfxgh2z",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n3prabfxgh2z",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-02T22:02:28.424Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b10957631d76fbe66a11b1a",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-02T22:02:30.480Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "AdSNFyNl0rI",
+        "url": "https://www.youtube.com/shorts/AdSNFyNl0rI",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-barbarizando-2",
+        "privacidade": "public",
+        "playlistId": "PLPYvkof0acLM",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-02T22:02:33.479Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-02T15:03:12.490Z"
+  "atualizadoEm": "2026-12-02T22:02:33.479Z"
 }

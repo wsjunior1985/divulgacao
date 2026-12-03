@@ -29846,7 +29846,28 @@
         "em": "2026-12-03T20:02:24.941Z",
         "erro": null
       }
+    },
+    "carrossel-omeualbum-marque-brasil-2026-12-03": {
+      "instagram": {
+        "status": "ok",
+        "id": "18083477207398074",
+        "url": "https://www.instagram.com/p/18083477207398074",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "omeualbum",
+        "temaId": "marque-brasil",
+        "landingUrl": "https://omeualbum.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-omeualbum-marque-brasil"
+        },
+        "em": "2026-12-03T21:02:02.973Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-03T20:02:24.941Z"
+  "atualizadoEm": "2026-12-03T21:02:02.973Z"
 }

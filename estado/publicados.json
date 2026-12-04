@@ -30041,7 +30041,65 @@
         "em": "2026-12-04T01:02:12.315Z",
         "erro": null
       }
+    },
+    "756-remedin-gratis": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122129467545435454",
+        "url": "https://www.facebook.com/1293634587162251_122129467545435454",
+        "landingUrl": "https://remedin.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-remedin-gratis-c6-v0",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-remedin-gratis-c6-v0"
+        },
+        "em": "2026-12-04T11:00:55.096Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17929086879440255",
+        "url": "https://www.threads.net/@me/post/17929086879440255",
+        "landingUrl": "https://remedin.app.br/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-remedin-gratis-c6-v0",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-remedin-gratis-c6-v0"
+        },
+        "em": "2026-12-04T11:01:35.182Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n3tnagb3i52x",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n3tnagb3i52x",
+        "landingUrl": "https://remedin.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-remedin-gratis-c6-v0",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-remedin-gratis-c6-v0"
+        },
+        "em": "2026-12-04T11:01:36.924Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b129d93ab1784d881634038",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://remedin.app.br/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-remedin-gratis-c6-v0",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-remedin-gratis-c6-v0"
+        },
+        "em": "2026-12-04T11:01:39.377Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-04T01:02:12.315Z"
+  "atualizadoEm": "2026-12-04T11:01:39.377Z"
 }

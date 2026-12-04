@@ -30178,7 +30178,28 @@
         "em": "2026-12-04T14:01:42.467Z",
         "erro": null
       }
+    },
+    "carrossel-aeroliso-quando-comprar-2026-12-04": {
+      "instagram": {
+        "status": "ok",
+        "id": "18451740283177089",
+        "url": "https://www.instagram.com/p/18451740283177089",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "aeroliso",
+        "temaId": "quando-comprar",
+        "landingUrl": "https://aeroliso.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-aeroliso-quando-comprar"
+        },
+        "em": "2026-12-04T16:01:58.473Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-04T14:01:42.467Z"
+  "atualizadoEm": "2026-12-04T16:01:58.473Z"
 }

@@ -4287,7 +4287,89 @@
         },
         "em": "2026-12-03T22:02:25.945Z"
       }
+    },
+    "2026-12-04-p0-gasonol-3": {
+      "instagram": {
+        "status": "ok",
+        "id": "18658821721049619",
+        "url": "https://www.instagram.com/reel/18658821721049619",
+        "landingUrl": "https://gasonol.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-04T15:01:04.918Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1131584436304312",
+        "url": "https://www.facebook.com/1131584436304312",
+        "landingUrl": "https://gasonol.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-04T15:01:13.438Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17975752200196860",
+        "url": "https://www.threads.net/@me/post/17975752200196860",
+        "landingUrl": "https://gasonol.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-04T15:01:51.376Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n3u2p6ammc2j",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n3u2p6ammc2j",
+        "landingUrl": "https://gasonol.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-04T15:02:31.967Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b12d60a8f3a29af16ba375b",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://gasonol.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-04T15:02:34.768Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "cXtW2jyLdbs",
+        "url": "https://www.youtube.com/shorts/cXtW2jyLdbs",
+        "landingUrl": "https://gasonol.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-gasonol-3",
+        "privacidade": "public",
+        "playlistId": "PLCv7JRMsrtGw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-04T15:02:37.747Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-03T22:02:25.945Z"
+  "atualizadoEm": "2026-12-04T15:02:37.747Z"
 }

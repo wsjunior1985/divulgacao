@@ -30647,7 +30647,28 @@
         "em": "2026-12-05T11:01:40.994Z",
         "erro": null
       }
+    },
+    "carrossel-barbarizando-agenda-online-2026-12-05": {
+      "instagram": {
+        "status": "ok",
+        "id": "17912379807333892",
+        "url": "https://www.instagram.com/p/17912379807333892",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "barbarizando",
+        "temaId": "agenda-online",
+        "landingUrl": "https://barbarizando.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-barbarizando-agenda-online"
+        },
+        "em": "2026-12-05T12:02:04.498Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-05T11:01:40.994Z"
+  "atualizadoEm": "2026-12-05T12:02:04.498Z"
 }

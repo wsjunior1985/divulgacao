@@ -30942,7 +30942,28 @@
         "em": "2026-12-05T20:01:51.294Z",
         "erro": null
       }
+    },
+    "carrossel-remedin-cuidador-2026-12-05": {
+      "instagram": {
+        "status": "ok",
+        "id": "18103528433674406",
+        "url": "https://www.instagram.com/p/18103528433674406",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "remedin",
+        "temaId": "cuidador",
+        "landingUrl": "https://remedin.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-remedin-cuidador"
+        },
+        "em": "2026-12-05T21:01:46.750Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-05T20:01:51.294Z"
+  "atualizadoEm": "2026-12-05T21:01:46.750Z"
 }

@@ -4450,7 +4450,89 @@
         },
         "em": "2026-12-04T22:02:01.363Z"
       }
+    },
+    "2026-12-05-p1-fazopix-1": {
+      "instagram": {
+        "status": "ok",
+        "id": "18222585583351436",
+        "url": "https://www.instagram.com/reel/18222585583351436",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-fazopix-1",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-fazopix-1"
+        },
+        "em": "2026-12-05T22:01:13.213Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1633358901191224",
+        "url": "https://www.facebook.com/1633358901191224",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-fazopix-1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-fazopix-1"
+        },
+        "em": "2026-12-05T22:01:20.997Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18249934951315263",
+        "url": "https://www.threads.net/@me/post/18249934951315263",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-fazopix-1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-fazopix-1"
+        },
+        "em": "2026-12-05T22:02:01.655Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n3xcmfcvpi2a",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n3xcmfcvpi2a",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-fazopix-1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-fazopix-1"
+        },
+        "em": "2026-12-05T22:02:06.379Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1489e0b4760ec00e1d7d4b",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-fazopix-1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-fazopix-1"
+        },
+        "em": "2026-12-05T22:02:08.497Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "YC_VjnHfno8",
+        "url": "https://www.youtube.com/shorts/YC_VjnHfno8",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-fazopix-1",
+        "privacidade": "public",
+        "playlistId": "PLUX65i5RZqck",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-fazopix-1"
+        },
+        "em": "2026-12-05T22:02:11.374Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-04T22:02:01.363Z"
+  "atualizadoEm": "2026-12-05T22:02:11.374Z"
 }

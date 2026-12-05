@@ -30726,7 +30726,28 @@
         "em": "2026-12-05T14:01:37.844Z",
         "erro": null
       }
+    },
+    "carrossel-fazopix-qr-em-segundos-2026-12-05": {
+      "instagram": {
+        "status": "ok",
+        "id": "18112069261959093",
+        "url": "https://www.instagram.com/p/18112069261959093",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "fazopix",
+        "temaId": "qr-em-segundos",
+        "landingUrl": "https://fazopix.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-fazopix-qr-em-segundos"
+        },
+        "em": "2026-12-05T16:01:55.402Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-05T14:01:37.844Z"
+  "atualizadoEm": "2026-12-05T16:01:55.402Z"
 }

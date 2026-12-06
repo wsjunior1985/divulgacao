@@ -4614,7 +4614,89 @@
         },
         "em": "2026-12-06T15:02:32.451Z"
       }
+    },
+    "2026-12-06-p1-aieat-2": {
+      "instagram": {
+        "status": "ok",
+        "id": "17969435025229664",
+        "url": "https://www.instagram.com/reel/17969435025229664",
+        "landingUrl": "https://aieat.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-aieat-2",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-aieat-2"
+        },
+        "em": "2026-12-06T22:01:27.268Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1765119874588607",
+        "url": "https://www.facebook.com/1765119874588607",
+        "landingUrl": "https://aieat.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-aieat-2",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-aieat-2"
+        },
+        "em": "2026-12-06T22:01:32.600Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18058322396810915",
+        "url": "https://www.threads.net/@me/post/18058322396810915",
+        "landingUrl": "https://aieat.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-aieat-2",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-aieat-2"
+        },
+        "em": "2026-12-06T22:02:11.828Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n3zt3mhuyi2c",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n3zt3mhuyi2c",
+        "landingUrl": "https://aieat.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-aieat-2",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-aieat-2"
+        },
+        "em": "2026-12-06T22:02:16.575Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b15db6a47f487939524d9c5",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://aieat.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-aieat-2",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-aieat-2"
+        },
+        "em": "2026-12-06T22:02:18.898Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "OFdTK3lxG0o",
+        "url": "https://www.youtube.com/shorts/OFdTK3lxG0o",
+        "landingUrl": "https://aieat.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-aieat-2",
+        "privacidade": "public",
+        "playlistId": "PLeEvvq6jJPzw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-aieat-2"
+        },
+        "em": "2026-12-06T22:02:22.066Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-06T15:02:32.451Z"
+  "atualizadoEm": "2026-12-06T22:02:22.066Z"
 }

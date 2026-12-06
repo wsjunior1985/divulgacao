@@ -31195,7 +31195,28 @@
         "em": "2026-12-06T11:01:49.745Z",
         "erro": null
       }
+    },
+    "carrossel-aieat-sem-pesar-2026-12-06": {
+      "instagram": {
+        "status": "ok",
+        "id": "18149057518578884",
+        "url": "https://www.instagram.com/p/18149057518578884",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "aieat",
+        "temaId": "sem-pesar",
+        "landingUrl": "https://aieat.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-aieat-sem-pesar"
+        },
+        "em": "2026-12-06T12:02:02.578Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-06T11:01:49.745Z"
+  "atualizadoEm": "2026-12-06T12:02:02.578Z"
 }

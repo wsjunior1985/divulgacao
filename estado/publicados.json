@@ -31411,7 +31411,28 @@
         "em": "2026-12-06T18:31:32.873Z",
         "erro": null
       }
+    },
+    "carrossel-convertendo-medidas-2026-12-06": {
+      "instagram": {
+        "status": "ok",
+        "id": "18120261467037062",
+        "url": "https://www.instagram.com/p/18120261467037062",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "convertendo",
+        "temaId": "medidas",
+        "landingUrl": "https://convertendo.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-convertendo-medidas"
+        },
+        "em": "2026-12-06T19:01:46.564Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-06T18:31:32.873Z"
+  "atualizadoEm": "2026-12-06T19:01:46.564Z"
 }

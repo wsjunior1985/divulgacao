@@ -31959,7 +31959,28 @@
         "em": "2026-12-07T18:31:41.263Z",
         "erro": null
       }
+    },
+    "carrossel-rifazinha-pix-direto-2026-12-07": {
+      "instagram": {
+        "status": "ok",
+        "id": "17918129703285859",
+        "url": "https://www.instagram.com/p/17918129703285859",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "rifazinha",
+        "temaId": "pix-direto",
+        "landingUrl": "https://rifazinha.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-rifazinha-pix-direto"
+        },
+        "em": "2026-12-07T19:02:49.800Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-07T18:31:41.263Z"
+  "atualizadoEm": "2026-12-07T19:02:49.800Z"
 }

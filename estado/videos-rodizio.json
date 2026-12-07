@@ -4696,7 +4696,81 @@
         },
         "em": "2026-12-06T22:02:22.066Z"
       }
+    },
+    "2026-12-07-p0-gasonol-duvida": {
+      "instagram": {
+        "status": "ok",
+        "id": "17917700652288258",
+        "url": "https://www.instagram.com/reel/17917700652288258",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-2",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-07T15:02:10.059Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "2464475337629982",
+        "url": "https://www.facebook.com/2464475337629982",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-2",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-07T15:02:19.393Z"
+      },
+      "threads": {
+        "status": "erro",
+        "erro": "Threads: vídeo não ficou pronto a tempo",
+        "em": "2026-12-07T15:06:24.234Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n43md2vdyv2z",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n43md2vdyv2z",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-2",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-07T15:06:29.839Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b16cb7727136c9b5454ade6",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-2",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-07T15:06:32.016Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "Uhu-BZanwk4",
+        "url": "https://www.youtube.com/shorts/Uhu-BZanwk4",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-2",
+        "privacidade": "public",
+        "playlistId": "PLCv7JRMsrtGw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-07T15:06:34.423Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-06T22:02:22.066Z"
+  "atualizadoEm": "2026-12-07T15:06:34.423Z"
 }

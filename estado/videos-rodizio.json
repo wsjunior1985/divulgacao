@@ -4770,7 +4770,89 @@
         },
         "em": "2026-12-07T15:06:34.423Z"
       }
+    },
+    "2026-12-07-p1-remedin-2": {
+      "instagram": {
+        "status": "ok",
+        "id": "18117373529586361",
+        "url": "https://www.instagram.com/reel/18117373529586361",
+        "landingUrl": "https://remedin.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-remedin-2",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-remedin-2"
+        },
+        "em": "2026-12-07T22:01:16.158Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1820698755884628",
+        "url": "https://www.facebook.com/1820698755884628",
+        "landingUrl": "https://remedin.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-remedin-2",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-remedin-2"
+        },
+        "em": "2026-12-07T22:01:24.580Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17941895502127050",
+        "url": "https://www.threads.net/@me/post/17941895502127050",
+        "landingUrl": "https://remedin.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-remedin-2",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-remedin-2"
+        },
+        "em": "2026-12-07T22:02:03.101Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n44dkbgeln2d",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n44dkbgeln2d",
+        "landingUrl": "https://remedin.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-remedin-2",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-remedin-2"
+        },
+        "em": "2026-12-07T22:02:07.613Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b172ce16294fa06bc1e3ed8",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://remedin.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-remedin-2",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-remedin-2"
+        },
+        "em": "2026-12-07T22:02:10.268Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "Ka6WHFLvP2I",
+        "url": "https://www.youtube.com/shorts/Ka6WHFLvP2I",
+        "landingUrl": "https://remedin.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-2&utm_content=video-9x16-remedin-2",
+        "privacidade": "public",
+        "playlistId": "PLERgNaoZ6xdc",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-2",
+          "content": "video-9x16-remedin-2"
+        },
+        "em": "2026-12-07T22:02:13.426Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-07T15:06:34.423Z"
+  "atualizadoEm": "2026-12-07T22:02:13.426Z"
 }

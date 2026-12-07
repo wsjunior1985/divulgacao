@@ -31743,7 +31743,28 @@
         "em": "2026-12-07T11:01:48.385Z",
         "erro": null
       }
+    },
+    "carrossel-papelzinho-natal-amigo-oculto-2026-12-07": {
+      "instagram": {
+        "status": "ok",
+        "id": "18031924061871683",
+        "url": "https://www.instagram.com/p/18031924061871683",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "papelzinho",
+        "temaId": "natal-amigo-oculto",
+        "landingUrl": "https://papelzinho.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-papelzinho-natal-amigo-oculto"
+        },
+        "em": "2026-12-07T12:01:58.551Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-07T11:01:48.385Z"
+  "atualizadoEm": "2026-12-07T12:01:58.551Z"
 }

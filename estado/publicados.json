@@ -32586,7 +32586,28 @@
         "em": "2026-12-08T20:01:47.857Z",
         "erro": null
       }
+    },
+    "carrossel-fazopix-sem-cadastro-2026-12-08": {
+      "instagram": {
+        "status": "ok",
+        "id": "18090854027706121",
+        "url": "https://www.instagram.com/p/18090854027706121",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "fazopix",
+        "temaId": "sem-cadastro",
+        "landingUrl": "https://fazopix.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-fazopix-sem-cadastro"
+        },
+        "em": "2026-12-08T21:02:05.004Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-08T20:01:47.857Z"
+  "atualizadoEm": "2026-12-08T21:02:05.004Z"
 }

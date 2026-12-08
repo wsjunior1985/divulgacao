@@ -32291,7 +32291,28 @@
         "em": "2026-12-08T11:01:47.784Z",
         "erro": null
       }
+    },
+    "carrossel-euquiz-sem-cadastro-2026-12-08": {
+      "instagram": {
+        "status": "ok",
+        "id": "18144784852615839",
+        "url": "https://www.instagram.com/p/18144784852615839",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "euquiz",
+        "temaId": "sem-cadastro",
+        "landingUrl": "https://euquiz.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-euquiz-sem-cadastro"
+        },
+        "em": "2026-12-08T12:01:46.134Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-08T11:01:47.784Z"
+  "atualizadoEm": "2026-12-08T12:01:46.135Z"
 }

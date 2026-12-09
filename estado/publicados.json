@@ -33134,7 +33134,28 @@
         "em": "2026-12-09T20:01:46.552Z",
         "erro": null
       }
+    },
+    "carrossel-vaidarquanto-orcamento-2026-12-09": {
+      "instagram": {
+        "status": "ok",
+        "id": "17924025237537294",
+        "url": "https://www.instagram.com/p/17924025237537294",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "vaidarquanto",
+        "temaId": "orcamento",
+        "landingUrl": "https://vaidarquanto.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-vaidarquanto-orcamento"
+        },
+        "em": "2026-12-09T21:01:54.837Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-09T20:01:46.552Z"
+  "atualizadoEm": "2026-12-09T21:01:54.837Z"
 }

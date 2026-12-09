@@ -32918,7 +32918,28 @@
         "em": "2026-12-09T14:02:15.529Z",
         "erro": null
       }
+    },
+    "carrossel-remedin-estoque-2026-12-09": {
+      "instagram": {
+        "status": "ok",
+        "id": "18112709402629785",
+        "url": "https://www.instagram.com/p/18112709402629785",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "remedin",
+        "temaId": "estoque",
+        "landingUrl": "https://remedin.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-remedin-estoque"
+        },
+        "em": "2026-12-09T16:04:03.084Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-09T14:02:15.529Z"
+  "atualizadoEm": "2026-12-09T16:04:03.085Z"
 }

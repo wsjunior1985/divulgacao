@@ -32839,7 +32839,28 @@
         "em": "2026-12-09T11:01:44.575Z",
         "erro": null
       }
+    },
+    "carrossel-gasonol-preco-limite-2026-12-09": {
+      "instagram": {
+        "status": "ok",
+        "id": "17969683059241243",
+        "url": "https://www.instagram.com/p/17969683059241243",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "gasonol",
+        "temaId": "preco-limite",
+        "landingUrl": "https://gasonol.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-gasonol-preco-limite"
+        },
+        "em": "2026-12-09T12:02:19.176Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-09T11:01:44.575Z"
+  "atualizadoEm": "2026-12-09T12:02:19.176Z"
 }

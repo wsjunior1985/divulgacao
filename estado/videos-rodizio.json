@@ -5180,7 +5180,89 @@
         },
         "em": "2026-12-09T22:02:15.419Z"
       }
+    },
+    "2026-12-10-p0-convertendo-1": {
+      "instagram": {
+        "status": "ok",
+        "id": "18000787556994666",
+        "url": "https://www.instagram.com/reel/18000787556994666",
+        "landingUrl": "https://convertendo.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:01:18.610Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "29438656289130122",
+        "url": "https://www.facebook.com/29438656289130122",
+        "landingUrl": "https://convertendo.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:01:25.539Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17938428960412971",
+        "url": "https://www.threads.net/@me/post/17938428960412971",
+        "landingUrl": "https://convertendo.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:01:56.248Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4d5hsmdg62x",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4d5hsmdg62x",
+        "landingUrl": "https://convertendo.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:02:00.706Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1abeeba40cefe7b8d48041",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://convertendo.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:02:03.678Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "UQLJElT9FVU",
+        "url": "https://www.youtube.com/shorts/UQLJElT9FVU",
+        "landingUrl": "https://convertendo.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "privacidade": "public",
+        "playlistId": "PLZGo6rhBhTjw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:02:06.666Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-09T22:02:15.419Z"
+  "atualizadoEm": "2026-12-10T15:02:06.666Z"
 }

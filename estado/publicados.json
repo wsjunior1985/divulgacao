@@ -33603,7 +33603,28 @@
         "em": "2026-12-10T18:33:41.703Z",
         "erro": null
       }
+    },
+    "carrossel-papelzinho-natal-amigolate-2026-12-10": {
+      "instagram": {
+        "status": "ok",
+        "id": "18136496407687198",
+        "url": "https://www.instagram.com/p/18136496407687198",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "papelzinho",
+        "temaId": "natal-amigolate",
+        "landingUrl": "https://papelzinho.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-papelzinho-natal-amigolate"
+        },
+        "em": "2026-12-10T19:02:00.293Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-10T18:33:41.703Z"
+  "atualizadoEm": "2026-12-10T19:02:00.294Z"
 }

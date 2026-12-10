@@ -33329,7 +33329,65 @@
         "em": "2026-12-10T01:01:39.778Z",
         "erro": null
       }
+    },
+    "798-remedin-cuidador": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122130354195435454",
+        "url": "https://www.facebook.com/1293634587162251_122130354195435454",
+        "landingUrl": "https://remedin.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-remedin-cuidador-c7-v0",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-remedin-cuidador-c7-v0"
+        },
+        "em": "2026-12-10T11:01:08.754Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17916400200662005",
+        "url": "https://www.threads.net/@me/post/17916400200662005",
+        "landingUrl": "https://remedin.app.br/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-remedin-cuidador-c7-v0",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-remedin-cuidador-c7-v0"
+        },
+        "em": "2026-12-10T11:01:47.136Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4cq2c2ygu2z",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4cq2c2ygu2z",
+        "landingUrl": "https://remedin.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-remedin-cuidador-c7-v0",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-remedin-cuidador-c7-v0"
+        },
+        "em": "2026-12-10T11:01:48.502Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1a869e7e86a2dafc1aedb9",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://remedin.app.br/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-remedin-cuidador-c7-v0",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-remedin-cuidador-c7-v0"
+        },
+        "em": "2026-12-10T11:01:51.109Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-10T01:01:39.778Z"
+  "atualizadoEm": "2026-12-10T11:01:51.109Z"
 }

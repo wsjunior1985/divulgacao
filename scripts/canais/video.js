@@ -72,6 +72,9 @@ export async function threads({ legenda, urlVideo }) {
     campo: "status",
     ok: "FINISHED",
     rotulo: "Threads",
+    // O Threads costuma levar mais de 4 minutos para processar o vídeo;
+    // 100 consultas de 6s dão uns 10 minutos (o job tem limite de 20).
+    tentativas: 100,
   });
   const { id } = await graph(THREADS, `/${usuario}/threads_publish`, { creation_id: container, access_token: token }, "POST", "Threads");
   log(`threads: vídeo publicado (${id})`);

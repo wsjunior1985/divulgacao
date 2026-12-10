@@ -33466,7 +33466,28 @@
         "em": "2026-12-10T14:02:00.722Z",
         "erro": null
       }
+    },
+    "carrossel-opalpiteiro-perfil-com-numeros-2026-12-10": {
+      "instagram": {
+        "status": "ok",
+        "id": "17965382592253559",
+        "url": "https://www.instagram.com/p/17965382592253559",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "opalpiteiro",
+        "temaId": "perfil-com-numeros",
+        "landingUrl": "https://opalpiteiro.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-opalpiteiro-perfil-com-numeros"
+        },
+        "em": "2026-12-10T16:02:17.577Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-10T14:02:00.722Z"
+  "atualizadoEm": "2026-12-10T16:02:17.577Z"
 }

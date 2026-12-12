@@ -12,6 +12,7 @@
 //                      faltar, é descoberto a partir da Página)
 
 import { env, log, aviso, buscar } from "../lib/base.js";
+import { tentarDeNovo, erroPassageiroInstagram, midiaAindaIndisponivel } from "../lib/repetir.js";
 
 const GRAPH = `https://graph.facebook.com/${env("META_API_VERSION", "v21.0")}`;
 
@@ -63,7 +64,7 @@ async function descobrirInstagram(pagina, token) {
 
 /** Espera o container do Instagram sair de IN_PROGRESS antes de publicar. */
 async function aguardarContainer(container, token) {
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 24; i++) {
     const { status_code } = await graph(
       `/${container}`,
       { fields: "status_code", access_token: token },
@@ -75,10 +76,29 @@ async function aguardarContainer(container, token) {
     }
     await new Promise((r) => setTimeout(r, 5000));
   }
-  throw new Error("container do Instagram não ficou pronto em 60s");
+  throw new Error("container do Instagram não ficou pronto em 2 minutos");
 }
 
-export async function publicarInstagram({ texto, imagens }) {
+/**
+ * Publica no Instagram. Se a Meta falhar com um erro passageiro ANTES do passo
+ * final (media_publish), espera 1 minuto e refaz tudo uma vez. Depois que o
+ * media_publish foi chamado não refazemos, para não correr o risco de postar
+ * duas vezes.
+ */
+export async function publicarInstagram(dados) {
+  let chegouAoPublish = false;
+  return tentarDeNovo(
+    () => publicarInstagramUmaVez(dados, () => { chegouAoPublish = true; }),
+    {
+      vezes: 2,
+      esperaMs: 60000,
+      deveRepetir: (e) => !chegouAoPublish && erroPassageiroInstagram(e),
+      aoRepetir: (e) => aviso(`Instagram falhou (${e.message}); tentando de novo em 1 minuto.`),
+    },
+  );
+}
+
+async function publicarInstagramUmaVez({ texto, imagens }, marcarPublish) {
   const { token, pagina } = credenciais();
   const conta = credenciais().instagram || (await descobrirInstagram(pagina, token));
   if (!imagens?.length) throw new Error("Instagram exige pelo menos uma imagem");
@@ -109,10 +129,18 @@ export async function publicarInstagram({ texto, imagens }) {
   }
 
   await aguardarContainer(container, token);
-  const { id } = await graph(`/${conta}/media_publish`, {
-    creation_id: container,
-    access_token: token,
-  });
+  marcarPublish();
+  // "Media ID is not available" quer dizer que a Meta ainda não liberou o
+  // carrossel: nada foi postado, então é seguro esperar e pedir de novo.
+  const { id } = await tentarDeNovo(
+    () => graph(`/${conta}/media_publish`, { creation_id: container, access_token: token }),
+    {
+      vezes: 4,
+      esperaMs: 20000,
+      deveRepetir: midiaAindaIndisponivel,
+      aoRepetir: () => aviso("Instagram ainda não liberou o carrossel; esperando 20s para publicar."),
+    },
+  );
   return { id, url: `https://www.instagram.com/p/${id}` };
 }
 

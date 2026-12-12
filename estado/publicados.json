@@ -34581,7 +34581,28 @@
         "em": "2026-12-12T18:31:44.209Z",
         "erro": null
       }
+    },
+    "carrossel-gasonol-quanto-economiza-2026-12-12": {
+      "instagram": {
+        "status": "ok",
+        "id": "18216005611368601",
+        "url": "https://www.instagram.com/p/18216005611368601",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "gasonol",
+        "temaId": "quanto-economiza",
+        "landingUrl": "https://gasonol.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-gasonol-quanto-economiza"
+        },
+        "em": "2026-12-12T19:02:01.354Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-12T18:31:44.209Z"
+  "atualizadoEm": "2026-12-12T19:02:01.354Z"
 }

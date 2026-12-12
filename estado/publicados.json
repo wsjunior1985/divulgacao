@@ -34444,7 +34444,28 @@
         "em": "2026-12-12T12:02:14.950Z",
         "erro": null
       }
+    },
+    "carrossel-fazopix-valor-descricao-2026-12-12": {
+      "instagram": {
+        "status": "ok",
+        "id": "18124370152980795",
+        "url": "https://www.instagram.com/p/18124370152980795",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "fazopix",
+        "temaId": "valor-descricao",
+        "landingUrl": "https://fazopix.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-fazopix-valor-descricao"
+        },
+        "em": "2026-12-12T16:02:07.614Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-12T12:02:14.950Z"
+  "atualizadoEm": "2026-12-12T16:02:07.614Z"
 }

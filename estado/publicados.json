@@ -35150,7 +35150,28 @@
         "em": "2026-12-13T20:01:40.542Z",
         "erro": null
       }
+    },
+    "carrossel-opalpiteiro-free-premium-2026-12-13": {
+      "instagram": {
+        "status": "ok",
+        "id": "17920489677517986",
+        "url": "https://www.instagram.com/p/17920489677517986",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "opalpiteiro",
+        "temaId": "free-premium",
+        "landingUrl": "https://opalpiteiro.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-opalpiteiro-free-premium"
+        },
+        "em": "2026-12-13T21:01:47.100Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-13T20:01:40.542Z"
+  "atualizadoEm": "2026-12-13T21:01:47.100Z"
 }

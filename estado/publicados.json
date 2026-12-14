@@ -35640,7 +35640,27 @@
         "em": "2026-12-14T20:01:43.760Z",
         "erro": null
       }
+    },
+    "carrossel-aeroliso-monitoramento-diario-2026-12-14": {
+      "instagram": {
+        "status": "erro",
+        "mensagem": "fetch failed",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "aeroliso",
+        "temaId": "monitoramento-diario",
+        "landingUrl": "https://aeroliso.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-aeroliso-monitoramento-diario"
+        },
+        "em": "2026-12-14T21:01:57.646Z",
+        "erro": "fetch failed"
+      }
     }
   },
-  "atualizadoEm": "2026-12-14T20:01:43.760Z"
+  "atualizadoEm": "2026-12-14T21:01:57.646Z"
 }

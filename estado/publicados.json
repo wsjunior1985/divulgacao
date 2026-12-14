@@ -35424,7 +35424,28 @@
         "em": "2026-12-14T14:02:01.283Z",
         "erro": null
       }
+    },
+    "carrossel-omeualbum-trocas-organizadas-2026-12-14": {
+      "instagram": {
+        "status": "ok",
+        "id": "18652873075047280",
+        "url": "https://www.instagram.com/p/18652873075047280",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "omeualbum",
+        "temaId": "trocas-organizadas",
+        "landingUrl": "https://omeualbum.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-omeualbum-trocas-organizadas"
+        },
+        "em": "2026-12-14T16:02:01.526Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-14T14:02:01.283Z"
+  "atualizadoEm": "2026-12-14T16:02:01.526Z"
 }

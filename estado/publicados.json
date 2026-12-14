@@ -35561,7 +35561,28 @@
         "em": "2026-12-14T18:32:37.913Z",
         "erro": null
       }
+    },
+    "carrossel-rifazinha-sorteio-auditavel-2026-12-14": {
+      "instagram": {
+        "status": "ok",
+        "id": "17916452001666983",
+        "url": "https://www.instagram.com/p/17916452001666983",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "rifazinha",
+        "temaId": "sorteio-auditavel",
+        "landingUrl": "https://rifazinha.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-rifazinha-sorteio-auditavel"
+        },
+        "em": "2026-12-14T19:01:53.790Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-14T18:32:37.913Z"
+  "atualizadoEm": "2026-12-14T19:01:53.790Z"
 }

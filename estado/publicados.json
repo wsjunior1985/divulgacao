@@ -35776,7 +35776,28 @@
         "em": "2026-12-15T11:01:49.062Z",
         "erro": null
       }
+    },
+    "carrossel-euquiz-compartilhar-2026-12-15": {
+      "instagram": {
+        "status": "ok",
+        "id": "17936193117420248",
+        "url": "https://www.instagram.com/p/17936193117420248",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "euquiz",
+        "temaId": "compartilhar",
+        "landingUrl": "https://euquiz.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-euquiz-compartilhar"
+        },
+        "em": "2026-12-15T12:01:57.913Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-15T11:01:49.062Z"
+  "atualizadoEm": "2026-12-15T12:01:57.914Z"
 }

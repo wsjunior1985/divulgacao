@@ -35992,7 +35992,28 @@
         "em": "2026-12-15T18:31:54.965Z",
         "erro": null
       }
+    },
+    "carrossel-barbarizando-comandas-e-caixa-2026-12-15": {
+      "instagram": {
+        "status": "ok",
+        "id": "18125578345981011",
+        "url": "https://www.instagram.com/p/18125578345981011",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "barbarizando",
+        "temaId": "comandas-e-caixa",
+        "landingUrl": "https://barbarizando.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-barbarizando-comandas-e-caixa"
+        },
+        "em": "2026-12-15T19:02:25.438Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-15T18:31:54.965Z"
+  "atualizadoEm": "2026-12-15T19:02:25.438Z"
 }

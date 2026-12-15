@@ -35797,7 +35797,65 @@
         "em": "2026-12-15T12:01:57.913Z",
         "erro": null
       }
+    },
+    "834-rifazinha-sorteio-auditavel": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122131095549435454",
+        "url": "https://www.facebook.com/1293634587162251_122131095549435454",
+        "landingUrl": "https://rifazinha.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-rifazinha-sorteio-auditavel-c7-v0",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-rifazinha-sorteio-auditavel-c7-v0"
+        },
+        "em": "2026-12-15T14:01:29.160Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18124236899070901",
+        "url": "https://www.threads.net/@me/post/18124236899070901",
+        "landingUrl": "https://rifazinha.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-rifazinha-sorteio-auditavel-c7-v0",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-rifazinha-sorteio-auditavel-c7-v0"
+        },
+        "em": "2026-12-15T14:02:09.908Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4pmhhlgij2x",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4pmhhlgij2x",
+        "landingUrl": "https://rifazinha.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-rifazinha-sorteio-auditavel-c7-v0",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-rifazinha-sorteio-auditavel-c7-v0"
+        },
+        "em": "2026-12-15T14:02:12.135Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b2148676c5820fefbec1978",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://rifazinha.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-rifazinha-sorteio-auditavel-c7-v0",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-rifazinha-sorteio-auditavel-c7-v0"
+        },
+        "em": "2026-12-15T14:02:16.084Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-15T12:01:57.914Z"
+  "atualizadoEm": "2026-12-15T14:02:16.084Z"
 }

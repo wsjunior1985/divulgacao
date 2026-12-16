@@ -36265,7 +36265,28 @@
         "em": "2026-12-16T11:01:55.351Z",
         "erro": null
       }
+    },
+    "carrossel-gasonol-sem-instalar-2026-12-16": {
+      "instagram": {
+        "status": "ok",
+        "id": "17970268983215161",
+        "url": "https://www.instagram.com/p/17970268983215161",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "gasonol",
+        "temaId": "sem-instalar",
+        "landingUrl": "https://gasonol.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-gasonol-sem-instalar"
+        },
+        "em": "2026-12-16T12:02:41.278Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-16T11:01:55.351Z"
+  "atualizadoEm": "2026-12-16T12:02:41.278Z"
 }

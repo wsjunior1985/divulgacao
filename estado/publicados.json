@@ -36580,7 +36580,28 @@
         "em": "2026-12-17T11:01:48.692Z",
         "erro": null
       }
+    },
+    "carrossel-convertendo-scanner-etiqueta-2026-12-17": {
+      "instagram": {
+        "status": "ok",
+        "id": "18154674634542459",
+        "url": "https://www.instagram.com/p/18154674634542459",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "convertendo",
+        "temaId": "scanner-etiqueta",
+        "landingUrl": "https://convertendo.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-convertendo-scanner-etiqueta"
+        },
+        "em": "2026-12-17T12:02:03.623Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-17T11:01:48.692Z"
+  "atualizadoEm": "2026-12-17T12:02:03.623Z"
 }

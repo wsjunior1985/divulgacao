@@ -36679,7 +36679,28 @@
         "em": "2026-12-17T16:01:25.454Z",
         "erro": "fetch failed"
       }
+    },
+    "carrossel-papelzinho-natal-sugestoes-de-presente-2026-12-17": {
+      "instagram": {
+        "status": "ok",
+        "id": "18151352863595059",
+        "url": "https://www.instagram.com/p/18151352863595059",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "papelzinho",
+        "temaId": "natal-sugestoes-de-presente",
+        "landingUrl": "https://papelzinho.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-papelzinho-natal-sugestoes-de-presente"
+        },
+        "em": "2026-12-17T19:02:06.536Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-17T16:01:25.454Z"
+  "atualizadoEm": "2026-12-17T19:02:06.536Z"
 }

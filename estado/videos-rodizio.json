@@ -6246,7 +6246,89 @@
         },
         "em": "2026-12-17T15:02:32.583Z"
       }
+    },
+    "2026-12-17-p1-aeroliso": {
+      "instagram": {
+        "status": "ok",
+        "id": "18133696463302006",
+        "url": "https://www.instagram.com/reel/18133696463302006",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:01:43.171Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1172516745136381",
+        "url": "https://www.facebook.com/1172516745136381",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:01:50.778Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18030031631935886",
+        "url": "https://www.threads.net/@me/post/18030031631935886",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:02:28.565Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4viaas64x27",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4viaas64x27",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:02:33.566Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b245bfb4487d8c969027e42",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:02:36.005Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "dBKw1IoZSog",
+        "url": "https://www.youtube.com/shorts/dBKw1IoZSog",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "privacidade": "public",
+        "playlistId": "PLVpA7lazaVe0",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:02:38.492Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-17T15:02:32.583Z"
+  "atualizadoEm": "2026-12-17T22:02:38.493Z"
 }

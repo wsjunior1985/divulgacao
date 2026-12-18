@@ -37090,7 +37090,28 @@
         "em": "2026-12-18T14:02:38.758Z",
         "erro": null
       }
+    },
+    "carrossel-aeroliso-gratis-sem-cartao-2026-12-18": {
+      "instagram": {
+        "status": "ok",
+        "id": "18151627810590954",
+        "url": "https://www.instagram.com/p/18151627810590954",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "aeroliso",
+        "temaId": "gratis-sem-cartao",
+        "landingUrl": "https://aeroliso.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-aeroliso-gratis-sem-cartao"
+        },
+        "em": "2026-12-18T16:02:02.332Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-18T14:02:38.758Z"
+  "atualizadoEm": "2026-12-18T16:02:02.332Z"
 }

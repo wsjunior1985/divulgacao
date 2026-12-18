@@ -37169,7 +37169,65 @@
         "em": "2026-12-18T17:01:58.511Z",
         "erro": null
       }
+    },
+    "100028-papelzinho-natal-sugestoes-de-presente": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122131609629435454",
+        "url": "https://www.facebook.com/1293634587162251_122131609629435454",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-papelzinho-natal-sugestoes-de-presente-c12503-v2",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-papelzinho-natal-sugestoes-de-presente-c12503-v2"
+        },
+        "em": "2026-12-18T18:31:10.989Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17993891685120355",
+        "url": "https://www.threads.net/@me/post/17993891685120355",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-papelzinho-natal-sugestoes-de-presente-c12503-v2",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-papelzinho-natal-sugestoes-de-presente-c12503-v2"
+        },
+        "em": "2026-12-18T18:31:47.470Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4xmwd3ulg2x",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4xmwd3ulg2x",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-papelzinho-natal-sugestoes-de-presente-c12503-v2",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-papelzinho-natal-sugestoes-de-presente-c12503-v2"
+        },
+        "em": "2026-12-18T18:31:48.624Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b257c1644cf8408dadab162",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-papelzinho-natal-sugestoes-de-presente-c12503-v2",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-papelzinho-natal-sugestoes-de-presente-c12503-v2"
+        },
+        "em": "2026-12-18T18:31:51.108Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-18T17:01:58.511Z"
+  "atualizadoEm": "2026-12-18T18:31:51.108Z"
 }

@@ -37326,7 +37326,65 @@
         "em": "2026-12-18T21:02:20.606Z",
         "erro": null
       }
+    },
+    "858-convertendo-franquia": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122131632579435454",
+        "url": "https://www.facebook.com/1293634587162251_122131632579435454",
+        "landingUrl": "https://convertendo.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-convertendo-franquia-c7-v0",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-convertendo-franquia-c7-v0"
+        },
+        "em": "2026-12-18T23:01:00.836Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18122775238818882",
+        "url": "https://www.threads.net/@me/post/18122775238818882",
+        "landingUrl": "https://convertendo.app.br/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-convertendo-franquia-c7-v0",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-convertendo-franquia-c7-v0"
+        },
+        "em": "2026-12-18T23:01:42.620Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4y3yybjmg2d",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4y3yybjmg2d",
+        "landingUrl": "https://convertendo.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-convertendo-franquia-c7-v0",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-convertendo-franquia-c7-v0"
+        },
+        "em": "2026-12-18T23:01:44.068Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b25bb5a90643a28a1045960",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://convertendo.app.br/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-convertendo-franquia-c7-v0",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-convertendo-franquia-c7-v0"
+        },
+        "em": "2026-12-18T23:01:46.358Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-18T21:02:20.606Z"
+  "atualizadoEm": "2026-12-18T23:01:46.358Z"
 }

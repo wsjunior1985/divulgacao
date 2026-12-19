@@ -37795,7 +37795,28 @@
         "em": "2026-12-19T20:01:47.937Z",
         "erro": null
       }
+    },
+    "carrossel-remedin-ia-2026-12-19": {
+      "instagram": {
+        "status": "ok",
+        "id": "18122210938825682",
+        "url": "https://www.instagram.com/p/18122210938825682",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "remedin",
+        "temaId": "ia",
+        "landingUrl": "https://remedin.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-remedin-ia"
+        },
+        "em": "2026-12-19T21:02:28.024Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-19T20:01:47.937Z"
+  "atualizadoEm": "2026-12-19T21:02:28.024Z"
 }

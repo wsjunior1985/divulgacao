@@ -37716,7 +37716,28 @@
         "em": "2026-12-19T18:31:47.774Z",
         "erro": null
       }
+    },
+    "carrossel-gasonol-consumo-oficial-2026-12-19": {
+      "instagram": {
+        "status": "ok",
+        "id": "18028400192946639",
+        "url": "https://www.instagram.com/p/18028400192946639",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "gasonol",
+        "temaId": "consumo-oficial",
+        "landingUrl": "https://gasonol.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-gasonol-consumo-oficial"
+        },
+        "em": "2026-12-19T19:02:16.144Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-19T18:31:47.774Z"
+  "atualizadoEm": "2026-12-19T19:02:16.144Z"
 }

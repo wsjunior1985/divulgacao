@@ -37579,7 +37579,28 @@
         "em": "2026-12-19T14:01:47.730Z",
         "erro": null
       }
+    },
+    "carrossel-fazopix-copiar-compartilhar-baixar-2026-12-19": {
+      "instagram": {
+        "status": "ok",
+        "id": "17921217855515453",
+        "url": "https://www.instagram.com/p/17921217855515453",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "fazopix",
+        "temaId": "copiar-compartilhar-baixar",
+        "landingUrl": "https://fazopix.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-fazopix-copiar-compartilhar-baixar"
+        },
+        "em": "2026-12-19T16:02:13.492Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-19T14:01:47.730Z"
+  "atualizadoEm": "2026-12-19T16:02:13.492Z"
 }

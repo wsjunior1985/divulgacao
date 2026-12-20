@@ -38010,7 +38010,28 @@
         "em": "2026-12-20T12:01:48.113Z",
         "erro": "fetch failed"
       }
+    },
+    "carrossel-vaidarquanto-sem-baixar-2026-12-20": {
+      "instagram": {
+        "status": "ok",
+        "id": "18099460385167363",
+        "url": "https://www.instagram.com/p/18099460385167363",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "vaidarquanto",
+        "temaId": "sem-baixar",
+        "landingUrl": "https://vaidarquanto.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-vaidarquanto-sem-baixar"
+        },
+        "em": "2026-12-20T16:01:51.683Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-20T12:01:48.113Z"
+  "atualizadoEm": "2026-12-20T16:01:51.683Z"
 }

@@ -37990,7 +37990,27 @@
         "em": "2026-12-20T11:01:54.918Z",
         "erro": null
       }
+    },
+    "carrossel-aieat-gratis-testar-2026-12-20": {
+      "instagram": {
+        "status": "erro",
+        "mensagem": "fetch failed",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "aieat",
+        "temaId": "gratis-testar",
+        "landingUrl": "https://aieat.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-aieat-gratis-testar"
+        },
+        "em": "2026-12-20T12:01:48.113Z",
+        "erro": "fetch failed"
+      }
     }
   },
-  "atualizadoEm": "2026-12-20T11:01:54.918Z"
+  "atualizadoEm": "2026-12-20T12:01:48.113Z"
 }

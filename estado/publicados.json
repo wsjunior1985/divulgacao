@@ -38421,7 +38421,28 @@
         "em": "2026-12-21T11:01:50.415Z",
         "erro": null
       }
+    },
+    "carrossel-papelzinho-confra-da-firma-2026-12-21": {
+      "instagram": {
+        "status": "ok",
+        "id": "18033251201927599",
+        "url": "https://www.instagram.com/p/18033251201927599",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "papelzinho",
+        "temaId": "confra-da-firma",
+        "landingUrl": "https://papelzinho.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-papelzinho-confra-da-firma"
+        },
+        "em": "2026-12-21T12:02:06.484Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-21T11:01:50.415Z"
+  "atualizadoEm": "2026-12-21T12:02:06.484Z"
 }

@@ -38931,7 +38931,28 @@
         "em": "2026-12-22T14:02:14.194Z",
         "erro": null
       }
+    },
+    "carrossel-voutrocar-sem-chute-2026-12-22": {
+      "instagram": {
+        "status": "ok",
+        "id": "18069774839630605",
+        "url": "https://www.instagram.com/p/18069774839630605",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "voutrocar",
+        "temaId": "sem-chute",
+        "landingUrl": "https://voutrocar.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-voutrocar-sem-chute"
+        },
+        "em": "2026-12-22T16:02:15.117Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-22T14:02:14.194Z"
+  "atualizadoEm": "2026-12-22T16:02:15.117Z"
 }

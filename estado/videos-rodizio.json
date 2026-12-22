@@ -5180,7 +5180,1647 @@
         },
         "em": "2026-12-09T22:02:15.419Z"
       }
+    },
+    "2026-12-10-p0-convertendo-1": {
+      "instagram": {
+        "status": "ok",
+        "id": "18000787556994666",
+        "url": "https://www.instagram.com/reel/18000787556994666",
+        "landingUrl": "https://convertendo.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:01:18.610Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "29438656289130122",
+        "url": "https://www.facebook.com/29438656289130122",
+        "landingUrl": "https://convertendo.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:01:25.539Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17938428960412971",
+        "url": "https://www.threads.net/@me/post/17938428960412971",
+        "landingUrl": "https://convertendo.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:01:56.248Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4d5hsmdg62x",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4d5hsmdg62x",
+        "landingUrl": "https://convertendo.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:02:00.706Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1abeeba40cefe7b8d48041",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://convertendo.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:02:03.678Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "UQLJElT9FVU",
+        "url": "https://www.youtube.com/shorts/UQLJElT9FVU",
+        "landingUrl": "https://convertendo.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo-1",
+        "privacidade": "public",
+        "playlistId": "PLZGo6rhBhTjw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo-1"
+        },
+        "em": "2026-12-10T15:02:06.666Z"
+      }
+    },
+    "2026-12-10-p1-remedin": {
+      "instagram": {
+        "status": "ok",
+        "id": "17893007556479578",
+        "url": "https://www.instagram.com/reel/17893007556479578",
+        "landingUrl": "https://remedin.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin"
+        },
+        "em": "2026-12-10T22:01:14.411Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "3349644425231311",
+        "url": "https://www.facebook.com/3349644425231311",
+        "landingUrl": "https://remedin.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin"
+        },
+        "em": "2026-12-10T22:01:20.374Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18044447675847775",
+        "url": "https://www.threads.net/@me/post/18044447675847775",
+        "landingUrl": "https://remedin.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin"
+        },
+        "em": "2026-12-10T22:01:53.599Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4duwr4ofw2j",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4duwr4ofw2j",
+        "landingUrl": "https://remedin.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin"
+        },
+        "em": "2026-12-10T22:01:58.510Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1b2158ffb008d725839fa4",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://remedin.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin"
+        },
+        "em": "2026-12-10T22:02:00.750Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "PANzHkGCAcg",
+        "url": "https://www.youtube.com/shorts/PANzHkGCAcg",
+        "landingUrl": "https://remedin.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin",
+        "privacidade": "public",
+        "playlistId": "PLERgNaoZ6xdc",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin"
+        },
+        "em": "2026-12-10T22:02:03.432Z"
+      }
+    },
+    "2026-12-11-p0-opalpiteiro-1": {
+      "instagram": {
+        "status": "ok",
+        "id": "18132350716887626",
+        "url": "https://www.instagram.com/reel/18132350716887626",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro-1",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro-1"
+        },
+        "em": "2026-12-11T15:02:17.042Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "2266380454305662",
+        "url": "https://www.facebook.com/2266380454305662",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro-1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro-1"
+        },
+        "em": "2026-12-11T15:02:22.095Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18117719735162683",
+        "url": "https://www.threads.net/@me/post/18117719735162683",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro-1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro-1"
+        },
+        "em": "2026-12-11T15:02:53.473Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4fnygztvc2r",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4fnygztvc2r",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro-1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro-1"
+        },
+        "em": "2026-12-11T15:02:58.330Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1c10a4412261e96062a1e5",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro-1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro-1"
+        },
+        "em": "2026-12-11T15:03:00.981Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "gZAh7pI-fIk",
+        "url": "https://www.youtube.com/shorts/gZAh7pI-fIk",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro-1",
+        "privacidade": "public",
+        "playlistId": "PLbr6RENNSz-0",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro-1"
+        },
+        "em": "2026-12-11T15:03:03.868Z"
+      }
+    },
+    "2026-12-11-p1-waldeapps-teste": {
+      "instagram": {
+        "status": "ok",
+        "id": "18175697302461356",
+        "url": "https://www.instagram.com/reel/18175697302461356",
+        "landingUrl": "https://waldeapps.systems/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-11T22:01:15.682Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1695942065371274",
+        "url": "https://www.facebook.com/1695942065371274",
+        "landingUrl": "https://waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-11T22:01:21.031Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17924200566465648",
+        "url": "https://www.threads.net/@me/post/17924200566465648",
+        "landingUrl": "https://waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-11T22:01:54.951Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4gffpcwth2j",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4gffpcwth2j",
+        "landingUrl": "https://waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-11T22:01:59.284Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1c72d98f298016c66596a9",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-11T22:02:01.162Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "y-mVlkO7bCg",
+        "url": "https://www.youtube.com/shorts/y-mVlkO7bCg",
+        "landingUrl": "https://waldeapps.systems/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-waldeapps-teste",
+        "privacidade": "public",
+        "playlistId": "PLcRl21fcnKvE",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-11T22:02:03.197Z"
+      }
+    },
+    "2026-12-12-p1-vaidarquanto": {
+      "instagram": {
+        "status": "ok",
+        "id": "18122289676800755",
+        "url": "https://www.instagram.com/reel/18122289676800755",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-12T22:01:16.811Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1523871902990121",
+        "url": "https://www.facebook.com/1523871902990121",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-12T22:01:23.729Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17944184217404642",
+        "url": "https://www.threads.net/@me/post/17944184217404642",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-12T22:01:53.640Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4ivum3jgs2j",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4ivum3jgs2j",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-12T22:01:58.581Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1dc4586424bceeb23e5512",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-12T22:02:00.968Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "EqqRVYf4Ous",
+        "url": "https://www.youtube.com/shorts/EqqRVYf4Ous",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vaidarquanto",
+        "privacidade": "public",
+        "playlistId": "PLHBwGrIM2lDk",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-12T22:02:04.470Z"
+      }
+    },
+    "2026-12-13-p0-gasonol-1": {
+      "instagram": {
+        "status": "ok",
+        "id": "18433266661156183",
+        "url": "https://www.instagram.com/reel/18433266661156183",
+        "landingUrl": "https://gasonol.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-1",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-1"
+        },
+        "em": "2026-12-13T15:01:44.050Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "3005934726450225",
+        "url": "https://www.facebook.com/3005934726450225",
+        "landingUrl": "https://gasonol.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-1"
+        },
+        "em": "2026-12-13T15:01:51.630Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18134861125842758",
+        "url": "https://www.threads.net/@me/post/18134861125842758",
+        "landingUrl": "https://gasonol.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-1"
+        },
+        "em": "2026-12-13T15:02:29.102Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4kovkvybu2a",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4kovkvybu2a",
+        "landingUrl": "https://gasonol.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-1"
+        },
+        "em": "2026-12-13T15:02:34.184Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1eb38c5764005428856fa4",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://gasonol.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-1"
+        },
+        "em": "2026-12-13T15:02:36.451Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "_ilFPdG8Qc0",
+        "url": "https://www.youtube.com/shorts/_ilFPdG8Qc0",
+        "landingUrl": "https://gasonol.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-1",
+        "privacidade": "public",
+        "playlistId": "PLCv7JRMsrtGw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-1"
+        },
+        "em": "2026-12-13T15:02:40.002Z"
+      }
+    },
+    "2026-12-13-p1-papelzinho": {
+      "instagram": {
+        "status": "ok",
+        "id": "18214950433317085",
+        "url": "https://www.instagram.com/reel/18214950433317085",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-13T22:01:35.546Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "2210008102920656",
+        "url": "https://www.facebook.com/2210008102920656",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-13T22:01:42.809Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18136224487816650",
+        "url": "https://www.threads.net/@me/post/18136224487816650",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-13T22:02:23.314Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4lgeghjw42z",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4lgeghjw42z",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-13T22:02:28.894Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b1f15f65f81751efe3162f8",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-13T22:02:31.188Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "-nGfl1DZ6x4",
+        "url": "https://www.youtube.com/shorts/-nGfl1DZ6x4",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-papelzinho",
+        "privacidade": "public",
+        "playlistId": "PLIU2HhUzzWQA",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-13T22:02:34.319Z"
+      }
+    },
+    "2026-12-14-p1-convertendo": {
+      "instagram": {
+        "status": "ok",
+        "id": "18098711156692951",
+        "url": "https://www.instagram.com/reel/18098711156692951",
+        "landingUrl": "https://convertendo.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo"
+        },
+        "em": "2026-12-14T22:01:11.221Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "2390565181695570",
+        "url": "https://www.facebook.com/2390565181695570",
+        "landingUrl": "https://convertendo.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo"
+        },
+        "em": "2026-12-14T22:01:18.650Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18120305774614977",
+        "url": "https://www.threads.net/@me/post/18120305774614977",
+        "landingUrl": "https://convertendo.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo"
+        },
+        "em": "2026-12-14T22:01:49.571Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4nwsdkf4w26",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4nwsdkf4w26",
+        "landingUrl": "https://convertendo.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo"
+        },
+        "em": "2026-12-14T22:01:54.945Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b206755de170f7913b2453d",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://convertendo.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo"
+        },
+        "em": "2026-12-14T22:01:57.243Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "PKsnFShEjqQ",
+        "url": "https://www.youtube.com/shorts/PKsnFShEjqQ",
+        "landingUrl": "https://convertendo.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-convertendo",
+        "privacidade": "public",
+        "playlistId": "PLZGo6rhBhTjw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-convertendo"
+        },
+        "em": "2026-12-14T22:01:59.698Z"
+      }
+    },
+    "2026-12-15-p0-vdq-1": {
+      "instagram": {
+        "status": "ok",
+        "id": "18018062348761084",
+        "url": "https://www.instagram.com/reel/18018062348761084",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-1",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-1"
+        },
+        "em": "2026-12-15T15:01:49.569Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1403344175039858",
+        "url": "https://www.facebook.com/1403344175039858",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-1"
+        },
+        "em": "2026-12-15T15:01:55.053Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18003961797019108",
+        "url": "https://www.threads.net/@me/post/18003961797019108",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-1"
+        },
+        "em": "2026-12-15T15:02:25.875Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4pptcbuag23",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4pptcbuag23",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-1"
+        },
+        "em": "2026-12-15T15:02:30.449Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b2156880272c4ba7c53583c",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-1"
+        },
+        "em": "2026-12-15T15:02:33.435Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "mK6lho8oXEE",
+        "url": "https://www.youtube.com/shorts/mK6lho8oXEE",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-1",
+        "privacidade": "public",
+        "playlistId": "PLHBwGrIM2lDk",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-1"
+        },
+        "em": "2026-12-15T15:02:36.353Z"
+      }
+    },
+    "2026-12-15-p1-opalpiteiro": {
+      "instagram": {
+        "status": "ok",
+        "id": "18023904401986533",
+        "url": "https://www.instagram.com/reel/18023904401986533",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2026-12-15T22:02:07.986Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1164542659824659",
+        "url": "https://www.facebook.com/1164542659824659",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2026-12-15T22:02:15.637Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18136826008783524",
+        "url": "https://www.threads.net/@me/post/18136826008783524",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2026-12-15T22:03:00.095Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4qhde4iho2u",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4qhde4iho2u",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2026-12-15T22:03:05.312Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b21b91c83f536de61f480d0",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2026-12-15T22:03:08.346Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "nsYSWQRGx4k",
+        "url": "https://www.youtube.com/shorts/nsYSWQRGx4k",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-opalpiteiro",
+        "privacidade": "public",
+        "playlistId": "PLbr6RENNSz-0",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2026-12-15T22:03:11.130Z"
+      }
+    },
+    "2026-12-16-p0-gasonol-4": {
+      "instagram": {
+        "status": "ok",
+        "id": "18149612503524480",
+        "url": "https://www.instagram.com/reel/18149612503524480",
+        "landingUrl": "https://gasonol.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-4",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-4"
+        },
+        "em": "2026-12-16T15:01:28.940Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1950923402742647",
+        "url": "https://www.facebook.com/1950923402742647",
+        "landingUrl": "https://gasonol.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-4",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-4"
+        },
+        "em": "2026-12-16T15:01:35.704Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18023214263960695",
+        "url": "https://www.threads.net/@me/post/18023214263960695",
+        "landingUrl": "https://gasonol.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-4",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-4"
+        },
+        "em": "2026-12-16T15:02:13.475Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4sabu45ie2q",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4sabu45ie2q",
+        "landingUrl": "https://gasonol.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-4",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-4"
+        },
+        "em": "2026-12-16T15:02:18.243Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b22a7fc744d71b5eb87413c",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://gasonol.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-4",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-4"
+        },
+        "em": "2026-12-16T15:02:20.852Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "u1V1rZ4IHAQ",
+        "url": "https://www.youtube.com/shorts/u1V1rZ4IHAQ",
+        "landingUrl": "https://gasonol.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-4",
+        "privacidade": "public",
+        "playlistId": "PLCv7JRMsrtGw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-4"
+        },
+        "em": "2026-12-16T15:02:23.687Z"
+      }
+    },
+    "2026-12-16-p1-barbarizando": {
+      "instagram": {
+        "status": "ok",
+        "id": "17952165150367700",
+        "url": "https://www.instagram.com/reel/17952165150367700",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando"
+        },
+        "em": "2026-12-16T22:01:24.327Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "2255676572021049",
+        "url": "https://www.facebook.com/2255676572021049",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando"
+        },
+        "em": "2026-12-16T22:01:31.510Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18121621193605821",
+        "url": "https://www.threads.net/@me/post/18121621193605821",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando"
+        },
+        "em": "2026-12-16T22:02:10.781Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4sxqrzid62q",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4sxqrzid62q",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando"
+        },
+        "em": "2026-12-16T22:02:15.420Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b230a69a1fbb595bd6ba009",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando"
+        },
+        "em": "2026-12-16T22:02:17.741Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "2LFaAyE-05Q",
+        "url": "https://www.youtube.com/shorts/2LFaAyE-05Q",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando",
+        "privacidade": "public",
+        "playlistId": "PLPYvkof0acLM",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando"
+        },
+        "em": "2026-12-16T22:02:20.433Z"
+      }
+    },
+    "2026-12-17-p0-remedin-1": {
+      "instagram": {
+        "status": "ok",
+        "id": "18668638267012476",
+        "url": "https://www.instagram.com/reel/18668638267012476",
+        "landingUrl": "https://remedin.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin-1",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin-1"
+        },
+        "em": "2026-12-17T15:01:35.598Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1629410655608066",
+        "url": "https://www.facebook.com/1629410655608066",
+        "landingUrl": "https://remedin.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin-1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin-1"
+        },
+        "em": "2026-12-17T15:01:44.757Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18224441698352862",
+        "url": "https://www.threads.net/@me/post/18224441698352862",
+        "landingUrl": "https://remedin.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin-1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin-1"
+        },
+        "em": "2026-12-17T15:02:22.640Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4uqr2z5xt2a",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4uqr2z5xt2a",
+        "landingUrl": "https://remedin.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin-1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin-1"
+        },
+        "em": "2026-12-17T15:02:28.155Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b23f986587a335829467a75",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://remedin.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin-1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin-1"
+        },
+        "em": "2026-12-17T15:02:30.391Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "BvQiXm99TrA",
+        "url": "https://www.youtube.com/shorts/BvQiXm99TrA",
+        "landingUrl": "https://remedin.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-remedin-1",
+        "privacidade": "public",
+        "playlistId": "PLERgNaoZ6xdc",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-remedin-1"
+        },
+        "em": "2026-12-17T15:02:32.583Z"
+      }
+    },
+    "2026-12-17-p1-aeroliso": {
+      "instagram": {
+        "status": "ok",
+        "id": "18133696463302006",
+        "url": "https://www.instagram.com/reel/18133696463302006",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:01:43.171Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1172516745136381",
+        "url": "https://www.facebook.com/1172516745136381",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:01:50.778Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18030031631935886",
+        "url": "https://www.threads.net/@me/post/18030031631935886",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:02:28.565Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4viaas64x27",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4viaas64x27",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:02:33.566Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b245bfb4487d8c969027e42",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:02:36.005Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "dBKw1IoZSog",
+        "url": "https://www.youtube.com/shorts/dBKw1IoZSog",
+        "landingUrl": "https://aeroliso.waldeapps.systems/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-aeroliso",
+        "privacidade": "public",
+        "playlistId": "PLVpA7lazaVe0",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-aeroliso"
+        },
+        "em": "2026-12-17T22:02:38.492Z"
+      }
+    },
+    "2026-12-18-p0-vdq-3": {
+      "instagram": {
+        "status": "ok",
+        "id": "18143288875677990",
+        "url": "https://www.instagram.com/reel/18143288875677990",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-3",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-3"
+        },
+        "em": "2026-12-18T15:01:45.942Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1861326531776668",
+        "url": "https://www.facebook.com/1861326531776668",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-3",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-3"
+        },
+        "em": "2026-12-18T15:01:58.223Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18353150044284901",
+        "url": "https://www.threads.net/@me/post/18353150044284901",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-3",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-3"
+        },
+        "em": "2026-12-18T15:02:35.190Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4xbadofro2a",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4xbadofro2a",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-3",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-3"
+        },
+        "em": "2026-12-18T15:02:39.900Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b254b11409cda59166850d9",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-3",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-3"
+        },
+        "em": "2026-12-18T15:02:41.989Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "rxhUZWTts60",
+        "url": "https://www.youtube.com/shorts/rxhUZWTts60",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-3",
+        "privacidade": "public",
+        "playlistId": "PLHBwGrIM2lDk",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-3"
+        },
+        "em": "2026-12-18T15:02:44.668Z"
+      }
+    },
+    "2026-12-18-p1-gasonol": {
+      "instagram": {
+        "status": "ok",
+        "id": "18136434964692805",
+        "url": "https://www.instagram.com/reel/18136434964692805",
+        "landingUrl": "https://gasonol.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol"
+        },
+        "em": "2026-12-18T22:01:37.912Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1003978045767049",
+        "url": "https://www.facebook.com/1003978045767049",
+        "landingUrl": "https://gasonol.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol"
+        },
+        "em": "2026-12-18T22:01:43.604Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18120164471036470",
+        "url": "https://www.threads.net/@me/post/18120164471036470",
+        "landingUrl": "https://gasonol.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol"
+        },
+        "em": "2026-12-18T22:02:25.004Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n4xyp2l6t62w",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n4xyp2l6t62w",
+        "landingUrl": "https://gasonol.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol"
+        },
+        "em": "2026-12-18T22:02:29.718Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b25ad771b94594abeb87cb3",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://gasonol.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol"
+        },
+        "em": "2026-12-18T22:02:31.741Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "cWRMPG3RR84",
+        "url": "https://www.youtube.com/shorts/cWRMPG3RR84",
+        "landingUrl": "https://gasonol.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol",
+        "privacidade": "public",
+        "playlistId": "PLCv7JRMsrtGw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol"
+        },
+        "em": "2026-12-18T22:02:34.332Z"
+      }
+    },
+    "2026-12-20-p0-barbarizando-2": {
+      "instagram": {
+        "status": "ok",
+        "id": "18130779793924750",
+        "url": "https://www.instagram.com/reel/18130779793924750",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-20T15:01:35.185Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1205008428545802",
+        "url": "https://www.facebook.com/1205008428545802",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-20T15:01:41.084Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18121895636590545",
+        "url": "https://www.threads.net/@me/post/18121895636590545",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-20T15:02:12.603Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n54c5jbr7s23",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n54c5jbr7s23",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-20T15:02:17.540Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b27edfb0a2e7b2b427696b4",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando-2",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-20T15:02:20.026Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "UYKN7dsonW4",
+        "url": "https://www.youtube.com/shorts/UYKN7dsonW4",
+        "landingUrl": "https://barbarizando.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-barbarizando-2",
+        "privacidade": "public",
+        "playlistId": "PLPYvkof0acLM",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-barbarizando-2"
+        },
+        "em": "2026-12-20T15:02:22.441Z"
+      }
+    },
+    "2026-12-20-p1-voutrocar": {
+      "instagram": {
+        "status": "ok",
+        "id": "18033535085703104",
+        "url": "https://www.instagram.com/reel/18033535085703104",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-voutrocar",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-voutrocar"
+        },
+        "em": "2026-12-20T22:01:25.341Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1751418123073338",
+        "url": "https://www.facebook.com/1751418123073338",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-voutrocar",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-voutrocar"
+        },
+        "em": "2026-12-20T22:01:32.948Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18196510492406179",
+        "url": "https://www.threads.net/@me/post/18196510492406179",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-voutrocar",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-voutrocar"
+        },
+        "em": "2026-12-20T22:02:11.053Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n54zmi534d2c",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n54zmi534d2c",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-voutrocar",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-voutrocar"
+        },
+        "em": "2026-12-20T22:02:15.695Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b28506a544619e1603fb727",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-voutrocar",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-voutrocar"
+        },
+        "em": "2026-12-20T22:02:18.189Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "a9muUsSE4WA",
+        "url": "https://www.youtube.com/shorts/a9muUsSE4WA",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-voutrocar",
+        "privacidade": "public",
+        "playlistId": "PLB-J0XKAO6yM",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-voutrocar"
+        },
+        "em": "2026-12-20T22:02:20.625Z"
+      }
+    },
+    "2026-12-21-p1-gasonol-3": {
+      "instagram": {
+        "status": "ok",
+        "id": "18110409065199307",
+        "url": "https://www.instagram.com/reel/18110409065199307",
+        "landingUrl": "https://gasonol.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-21T22:01:31.414Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1821515105771996",
+        "url": "https://www.facebook.com/1821515105771996",
+        "landingUrl": "https://gasonol.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-21T22:01:38.567Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18085991561450673",
+        "url": "https://www.threads.net/@me/post/18085991561450673",
+        "landingUrl": "https://gasonol.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-21T22:02:15.060Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n57k3jo27d26",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n57k3jo27d26",
+        "landingUrl": "https://gasonol.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-21T22:02:19.996Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b29a1eebbee64b45650a454",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://gasonol.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-3",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-21T22:02:22.275Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "Qvj8kRgU62w",
+        "url": "https://www.youtube.com/shorts/Qvj8kRgU62w",
+        "landingUrl": "https://gasonol.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-gasonol-3",
+        "privacidade": "public",
+        "playlistId": "PLCv7JRMsrtGw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-3"
+        },
+        "em": "2026-12-21T22:02:25.842Z"
+      }
+    },
+    "2026-12-22-p0-comunidade-do-ceu": {
+      "instagram": {
+        "status": "ok",
+        "id": "17975714777961989",
+        "url": "https://www.instagram.com/reel/17975714777961989",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:01:48.300Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "2108180909881949",
+        "url": "https://www.facebook.com/2108180909881949",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:01:55.176Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18121576274045288",
+        "url": "https://www.threads.net/@me/post/18121576274045288",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:02:34.002Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5bd3yrxxv2b",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5bd3yrxxv2b",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:02:39.103Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b2a9115a79ab3da20b77786",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:02:46.390Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "Hz1leDHIezA",
+        "url": "https://www.youtube.com/shorts/Hz1leDHIezA",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "privacidade": "public",
+        "playlistId": "PLaBo__nNYTfk",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:02:49.003Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-09T22:02:15.419Z"
+  "atualizadoEm": "2026-12-22T15:02:49.003Z"
 }

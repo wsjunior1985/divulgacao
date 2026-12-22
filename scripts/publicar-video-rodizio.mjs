@@ -13,7 +13,7 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
-import { carregarEnv, lerJson, agoraBRT, log, env, RAIZ } from "./lib/base.js";
+import { carregarEnv, lerJson, agoraBRT, log, env, RAIZ, buscar } from "./lib/base.js";
 
 carregarEnv();
 const CRONS = ["0 15 * * *", "0 22 * * *"]; // 12h e 19h BRT
@@ -70,7 +70,7 @@ async function baixarSeFaltar(arquivo) {
   const url = env("SUPABASE_URL"), bucket = env("SUPABASE_VIDEO_BUCKET", "marketing-videos");
   if (!url) throw new Error(`${arquivo} não existe e SUPABASE_URL não está definida`);
   const publica = `${url}/storage/v1/object/public/${bucket}/videos/${arquivo.split("/").pop()}`;
-  const res = await fetch(publica);
+  const res = await buscar(publica, {}, { tentativas: 5, esperaMs: 5000 });
   if (!res.ok) throw new Error(`download do vídeo falhou (${res.status}): ${publica}`);
   mkdirSync(dirname(caminho), { recursive: true });
   writeFileSync(caminho, Buffer.from(await res.arrayBuffer()));

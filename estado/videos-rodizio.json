@@ -6738,7 +6738,89 @@
         },
         "em": "2026-12-21T22:02:25.842Z"
       }
+    },
+    "2026-12-22-p0-comunidade-do-ceu": {
+      "instagram": {
+        "status": "ok",
+        "id": "17975714777961989",
+        "url": "https://www.instagram.com/reel/17975714777961989",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:01:48.300Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "2108180909881949",
+        "url": "https://www.facebook.com/2108180909881949",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:01:55.176Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18121576274045288",
+        "url": "https://www.threads.net/@me/post/18121576274045288",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:02:34.002Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5bd3yrxxv2b",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5bd3yrxxv2b",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:02:39.103Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b2a9115a79ab3da20b77786",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:02:46.390Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "Hz1leDHIezA",
+        "url": "https://www.youtube.com/shorts/Hz1leDHIezA",
+        "landingUrl": "https://comunidadedoceu.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-comunidade-do-ceu",
+        "privacidade": "public",
+        "playlistId": "PLaBo__nNYTfk",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-comunidade-do-ceu"
+        },
+        "em": "2026-12-22T15:02:49.003Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-21T22:02:25.842Z"
+  "atualizadoEm": "2026-12-22T15:02:49.003Z"
 }

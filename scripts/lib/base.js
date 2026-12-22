@@ -3,6 +3,13 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import net from "node:net";
+
+// O Node 22 tenta IPv4 e IPv6 em paralelo e desiste de cada endereço depois de
+// só 250 ms. O runner do GitHub não tem IPv6, então qualquer servidor que demore
+// mais de 250 ms para responder (o Supabase no VPS, nos EUA→Brasil) dá
+// "fetch failed / connect ETIMEDOUT" mesmo estando no ar. 5 s resolve.
+net.setDefaultAutoSelectFamilyAttemptTimeout(5000);
 
 export const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const FUSO = "America/Sao_Paulo";
@@ -103,7 +110,7 @@ export function agoraBRT(data = new Date()) {
 export const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** fetch com tentativas para erros transitórios (rede, 429, 5xx). */
-export async function buscar(url, opcoes = {}, { tentativas = 3, esperaMs = 2000 } = {}) {
+export async function buscar(url, opcoes = {}, { tentativas = 4, esperaMs = 3000 } = {}) {
   let ultimoErro;
   for (let i = 0; i < tentativas; i++) {
     try {

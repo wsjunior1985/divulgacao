@@ -16,7 +16,7 @@
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { basename } from "node:path";
-import { RAIZ, env, log, buscar } from "./base.js";
+import { RAIZ, env, log, aviso, buscar } from "./base.js";
 
 function git(args, opcoes = {}) {
   return execFileSync("git", args, { cwd: RAIZ, encoding: "utf8", ...opcoes }).trim();
@@ -75,6 +75,12 @@ async function hospedarNoGit(caminhosRelativos) {
   return caminhosRelativos.map((rel) => `https://raw.githubusercontent.com/${repo}/${sha}/${rel}`);
 }
 
+/** Falha de conexão (não é erro HTTP do Supabase, que deve continuar aparecendo). */
+export function erroDeRede(e) {
+  const texto = `${e?.message ?? e} ${e?.cause?.code ?? ""} ${e?.cause?.message ?? ""}`;
+  return /fetch failed|ETIMEDOUT|ECONNREFUSED|ECONNRESET|ENETUNREACH|EAI_AGAIN|ENOTFOUND|UND_ERR/i.test(texto);
+}
+
 async function hospedarNoSupabase(caminhosRelativos) {
   const url = env("SUPABASE_URL");
   const chave = env("SUPABASE_SERVICE_ROLE_KEY");
@@ -114,7 +120,20 @@ export async function publicarMidia(caminhos) {
 
   const modo = env("MEDIA_MODE", "git");
   const locais = caminhos.filter((c) => !/^https?:\/\//.test(c));
-  const urls = modo === "supabase" ? await hospedarNoSupabase(locais) : await hospedarNoGit(locais);
+  let urls;
+  if (modo === "supabase") {
+    try {
+      urls = await hospedarNoSupabase(locais);
+    } catch (e) {
+      // Supabase fora do ar ou inalcançável: o repositório é público, então as
+      // imagens também podem ser servidas pelo próprio GitHub (o modo antigo).
+      if (!erroDeRede(e)) throw e;
+      aviso(`Supabase inalcançável (${e.message}); usando o GitHub para hospedar as imagens.`);
+      urls = await hospedarNoGit(locais);
+    }
+  } else {
+    urls = await hospedarNoGit(locais);
+  }
   log(`mídia publicada (${modo}): ${urls[0]}`);
 
   // Recompõe mantendo a ordem original.

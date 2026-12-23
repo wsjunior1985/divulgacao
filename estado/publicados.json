@@ -39578,7 +39578,28 @@
         "em": "2026-12-23T20:02:53.612Z",
         "erro": null
       }
+    },
+    "carrossel-vaidarquanto-familia-2026-12-23": {
+      "instagram": {
+        "status": "ok",
+        "id": "17930793246201955",
+        "url": "https://www.instagram.com/p/17930793246201955",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "vaidarquanto",
+        "temaId": "familia",
+        "landingUrl": "https://vaidarquanto.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-vaidarquanto-familia"
+        },
+        "em": "2026-12-23T21:01:50.735Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-23T20:02:53.612Z"
+  "atualizadoEm": "2026-12-23T21:01:50.735Z"
 }

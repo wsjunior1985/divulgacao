@@ -39283,7 +39283,28 @@
         "em": "2026-12-23T11:01:53.253Z",
         "erro": null
       }
+    },
+    "carrossel-gasonol-mito-etanol-2026-12-23": {
+      "instagram": {
+        "status": "ok",
+        "id": "18104702306666151",
+        "url": "https://www.instagram.com/p/18104702306666151",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "gasonol",
+        "temaId": "mito-etanol",
+        "landingUrl": "https://gasonol.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-gasonol-mito-etanol"
+        },
+        "em": "2026-12-23T12:01:59.768Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-23T11:01:53.253Z"
+  "atualizadoEm": "2026-12-23T12:01:59.768Z"
 }

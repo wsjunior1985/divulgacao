@@ -40126,7 +40126,28 @@
         "em": "2026-12-24T20:01:57.785Z",
         "erro": null
       }
+    },
+    "carrossel-omeualbum-organizem-a-dois-2026-12-24": {
+      "instagram": {
+        "status": "ok",
+        "id": "18096503273218728",
+        "url": "https://www.instagram.com/p/18096503273218728",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "omeualbum",
+        "temaId": "organizem-a-dois",
+        "landingUrl": "https://omeualbum.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-omeualbum-organizem-a-dois"
+        },
+        "em": "2026-12-24T21:02:01.263Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-24T20:01:57.785Z"
+  "atualizadoEm": "2026-12-24T21:02:01.263Z"
 }

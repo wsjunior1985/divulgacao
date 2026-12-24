@@ -7148,7 +7148,89 @@
         },
         "em": "2026-12-24T15:02:42.671Z"
       }
+    },
+    "2026-12-24-p1-gasonol-duvida": {
+      "instagram": {
+        "status": "ok",
+        "id": "18124191232786025",
+        "url": "https://www.instagram.com/reel/18124191232786025",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-24T22:01:24.479Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "4632279510345348",
+        "url": "https://www.facebook.com/4632279510345348",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-24T22:01:32.201Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17988898043961150",
+        "url": "https://www.threads.net/@me/post/17988898043961150",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-24T22:02:03.714Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5h3hxkr7w2r",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5h3hxkr7w2r",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-24T22:02:08.999Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b2d9662bc1a406ff0c7900e",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-24T22:02:11.194Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "E2z6RKkuiTw",
+        "url": "https://www.youtube.com/shorts/E2z6RKkuiTw",
+        "landingUrl": "https://gasonol.com.br/?utm_content=video-9x16-gasonol-duvida&utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3",
+        "privacidade": "public",
+        "playlistId": "PLCv7JRMsrtGw",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-gasonol-duvida"
+        },
+        "em": "2026-12-24T22:02:13.857Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-24T15:02:42.672Z"
+  "atualizadoEm": "2026-12-24T22:02:13.857Z"
 }

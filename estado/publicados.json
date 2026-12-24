@@ -39910,7 +39910,28 @@
         "em": "2026-12-24T14:01:51.298Z",
         "erro": null
       }
+    },
+    "carrossel-opalpiteiro-ranking-da-galera-2026-12-24": {
+      "instagram": {
+        "status": "ok",
+        "id": "17950715880090712",
+        "url": "https://www.instagram.com/p/17950715880090712",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "opalpiteiro",
+        "temaId": "ranking-da-galera",
+        "landingUrl": "https://opalpiteiro.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-opalpiteiro-ranking-da-galera"
+        },
+        "em": "2026-12-24T16:02:12.018Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-24T14:01:51.298Z"
+  "atualizadoEm": "2026-12-24T16:02:12.018Z"
 }

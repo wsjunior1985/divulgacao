@@ -39715,7 +39715,65 @@
         "em": "2026-12-24T00:01:55.047Z",
         "erro": null
       }
+    },
+    "895-fazopix-claro-escuro-offline": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122132295243435454",
+        "url": "https://www.facebook.com/1293634587162251_122132295243435454",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-fazopix-claro-escuro-offline-c7-v1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-fazopix-claro-escuro-offline-c7-v1"
+        },
+        "em": "2026-12-24T01:02:40.225Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18136119739701084",
+        "url": "https://www.threads.net/@me/post/18136119739701084",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-fazopix-claro-escuro-offline-c7-v1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-fazopix-claro-escuro-offline-c7-v1"
+        },
+        "em": "2026-12-24T01:03:16.937Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5ev4xu2bz26",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5ev4xu2bz26",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-fazopix-claro-escuro-offline-c7-v1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-fazopix-claro-escuro-offline-c7-v1"
+        },
+        "em": "2026-12-24T01:03:18.273Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b2c6f57f4651c6202c6fb77",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://fazopix.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-fazopix-claro-escuro-offline-c7-v1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-fazopix-claro-escuro-offline-c7-v1"
+        },
+        "em": "2026-12-24T01:03:19.312Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-24T00:01:55.047Z"
+  "atualizadoEm": "2026-12-24T01:03:19.312Z"
 }

@@ -7312,7 +7312,89 @@
         },
         "em": "2026-12-25T15:02:03.112Z"
       }
+    },
+    "2026-12-25-p1-vdq-2": {
+      "instagram": {
+        "status": "ok",
+        "id": "17922267087265691",
+        "url": "https://www.instagram.com/reel/17922267087265691",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-2",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-2"
+        },
+        "em": "2026-12-25T22:01:10.265Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "2972514346480795",
+        "url": "https://www.facebook.com/2972514346480795",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-2",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-2"
+        },
+        "em": "2026-12-25T22:01:16.414Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17937161688425401",
+        "url": "https://www.threads.net/@me/post/17937161688425401",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-2",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-2"
+        },
+        "em": "2026-12-25T22:01:47.615Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5jlwes2ke2f",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5jlwes2ke2f",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-2",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-2"
+        },
+        "em": "2026-12-25T22:01:51.951Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b2ee7d21190b2fe84c31ff9",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-2",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-2"
+        },
+        "em": "2026-12-25T22:01:54.292Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "CA5aO-8JKcU",
+        "url": "https://www.youtube.com/shorts/CA5aO-8JKcU",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-3&utm_content=video-9x16-vdq-2",
+        "privacidade": "public",
+        "playlistId": "PLHBwGrIM2lDk",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-3",
+          "content": "video-9x16-vdq-2"
+        },
+        "em": "2026-12-25T22:01:56.864Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-25T15:02:03.112Z"
+  "atualizadoEm": "2026-12-25T22:01:56.864Z"
 }

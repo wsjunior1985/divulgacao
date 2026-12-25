@@ -40616,7 +40616,28 @@
         "em": "2026-12-25T20:01:55.667Z",
         "erro": null
       }
+    },
+    "carrossel-voutrocar-independente-2026-12-25": {
+      "instagram": {
+        "status": "ok",
+        "id": "18213412792375324",
+        "url": "https://www.instagram.com/p/18213412792375324",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "voutrocar",
+        "temaId": "independente",
+        "landingUrl": "https://voutrocar.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-voutrocar-independente"
+        },
+        "em": "2026-12-25T21:01:52.983Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-25T20:01:55.667Z"
+  "atualizadoEm": "2026-12-25T21:01:52.983Z"
 }

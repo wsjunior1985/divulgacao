@@ -40869,7 +40869,28 @@
         "em": "2026-12-26T11:02:49.681Z",
         "erro": null
       }
+    },
+    "carrossel-barbarizando-comissoes-e-repasses-2026-12-26": {
+      "instagram": {
+        "status": "ok",
+        "id": "18135205300833448",
+        "url": "https://www.instagram.com/p/18135205300833448",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "barbarizando",
+        "temaId": "comissoes-e-repasses",
+        "landingUrl": "https://barbarizando.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-barbarizando-comissoes-e-repasses"
+        },
+        "em": "2026-12-26T12:02:44.488Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-26T11:02:49.681Z"
+  "atualizadoEm": "2026-12-26T12:02:44.488Z"
 }

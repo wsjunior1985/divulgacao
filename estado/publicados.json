@@ -41243,7 +41243,65 @@
         "em": "2026-12-27T01:01:34.341Z",
         "erro": null
       }
+    },
+    "917-omeualbum-busca-por-voz": {
+      "facebook": {
+        "status": "erro",
+        "id": null,
+        "url": null,
+        "landingUrl": "https://omeualbum.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-omeualbum-busca-por-voz-c8-v2",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-omeualbum-busca-por-voz-c8-v2"
+        },
+        "em": "2026-12-27T11:02:11.233Z",
+        "erro": "Graph API: Missing or invalid image file (código 324/2069019)"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18123270322809259",
+        "url": "https://www.threads.net/@me/post/18123270322809259",
+        "landingUrl": "https://omeualbum.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-omeualbum-busca-por-voz-c8-v2",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-omeualbum-busca-por-voz-c8-v2"
+        },
+        "em": "2026-12-27T11:02:47.710Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5nhzqk5vc26",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5nhzqk5vc26",
+        "landingUrl": "https://omeualbum.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-omeualbum-busca-por-voz-c8-v2",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-omeualbum-busca-por-voz-c8-v2"
+        },
+        "em": "2026-12-27T11:02:48.937Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b30f0593e18cd5004a350df",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://omeualbum.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-omeualbum-busca-por-voz-c8-v2",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-omeualbum-busca-por-voz-c8-v2"
+        },
+        "em": "2026-12-27T11:02:50.100Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-27T01:01:34.341Z"
+  "atualizadoEm": "2026-12-27T11:02:50.100Z"
 }

@@ -41870,7 +41870,28 @@
         "em": "2026-12-28T14:02:52.041Z",
         "erro": null
       }
+    },
+    "carrossel-omeualbum-sem-cadastro-instala-2026-12-28": {
+      "instagram": {
+        "status": "ok",
+        "id": "18123809860847516",
+        "url": "https://www.instagram.com/p/18123809860847516",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "omeualbum",
+        "temaId": "sem-cadastro-instala",
+        "landingUrl": "https://omeualbum.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-omeualbum-sem-cadastro-instala"
+        },
+        "em": "2026-12-28T16:02:00.887Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-28T14:02:52.041Z"
+  "atualizadoEm": "2026-12-28T16:02:00.887Z"
 }

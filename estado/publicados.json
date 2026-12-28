@@ -42027,7 +42027,28 @@
         "em": "2026-12-28T20:01:56.437Z",
         "erro": null
       }
+    },
+    "carrossel-aeroliso-uma-rota-tudo-2026-12-28": {
+      "instagram": {
+        "status": "ok",
+        "id": "18239943169325683",
+        "url": "https://www.instagram.com/p/18239943169325683",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "aeroliso",
+        "temaId": "uma-rota-tudo",
+        "landingUrl": "https://aeroliso.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-aeroliso-uma-rota-tudo"
+        },
+        "em": "2026-12-28T21:02:10.102Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-28T20:01:56.437Z"
+  "atualizadoEm": "2026-12-28T21:02:10.102Z"
 }

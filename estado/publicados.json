@@ -41812,7 +41812,65 @@
         "em": "2026-12-28T12:01:52.777Z",
         "erro": null
       }
+    },
+    "925-aieat-padrao-da-semana": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122132918805435454",
+        "url": "https://www.facebook.com/1293634587162251_122132918805435454",
+        "landingUrl": "https://aieat.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-aieat-padrao-da-semana-c8-v1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-aieat-padrao-da-semana-c8-v1"
+        },
+        "em": "2026-12-28T14:01:53.903Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18143359895509111",
+        "url": "https://www.threads.net/@me/post/18143359895509111",
+        "landingUrl": "https://aieat.app.br/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-aieat-padrao-da-semana-c8-v1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-aieat-padrao-da-semana-c8-v1"
+        },
+        "em": "2026-12-28T14:02:32.531Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5qck3ddub2a",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5qck3ddub2a",
+        "landingUrl": "https://aieat.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-aieat-padrao-da-semana-c8-v1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-aieat-padrao-da-semana-c8-v1"
+        },
+        "em": "2026-12-28T14:02:33.896Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b326c0b9805f48aad2aff59",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://aieat.app.br/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-aieat-padrao-da-semana-c8-v1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-aieat-padrao-da-semana-c8-v1"
+        },
+        "em": "2026-12-28T14:02:52.041Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-28T12:01:52.778Z"
+  "atualizadoEm": "2026-12-28T14:02:52.041Z"
 }

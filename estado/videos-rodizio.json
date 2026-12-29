@@ -7722,7 +7722,89 @@
         },
         "em": "2026-12-28T22:02:01.838Z"
       }
+    },
+    "2026-12-29-p0-waldeapps-teste": {
+      "instagram": {
+        "status": "ok",
+        "id": "18080877866763850",
+        "url": "https://www.instagram.com/reel/18080877866763850",
+        "landingUrl": "https://waldeapps.systems/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-29T15:01:24.235Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1929474205159893",
+        "url": "https://www.facebook.com/1929474205159893",
+        "landingUrl": "https://waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-29T15:01:29.475Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18131569318957426",
+        "url": "https://www.threads.net/@me/post/18131569318957426",
+        "landingUrl": "https://waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-29T15:01:59.689Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5swdftssy2r",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5swdftssy2r",
+        "landingUrl": "https://waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-29T15:02:04.353Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b33cb6f131484acae03d37a",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-waldeapps-teste",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-29T15:02:07.454Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "i0PmazIUiss",
+        "url": "https://www.youtube.com/shorts/i0PmazIUiss",
+        "landingUrl": "https://waldeapps.systems/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-waldeapps-teste",
+        "privacidade": "public",
+        "playlistId": "PLcRl21fcnKvE",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-waldeapps-teste"
+        },
+        "em": "2026-12-29T15:02:10.047Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-28T22:02:01.838Z"
+  "atualizadoEm": "2026-12-29T15:02:10.047Z"
 }

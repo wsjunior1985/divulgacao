@@ -42517,7 +42517,28 @@
         "em": "2026-12-29T20:01:50.062Z",
         "erro": null
       }
+    },
+    "carrossel-fazopix-claro-escuro-offline-2026-12-29": {
+      "instagram": {
+        "status": "ok",
+        "id": "17917803300485796",
+        "url": "https://www.instagram.com/p/17917803300485796",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "fazopix",
+        "temaId": "claro-escuro-offline",
+        "landingUrl": "https://fazopix.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-fazopix-claro-escuro-offline"
+        },
+        "em": "2026-12-29T21:02:54.731Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-29T20:01:50.062Z"
+  "atualizadoEm": "2026-12-29T21:02:54.731Z"
 }

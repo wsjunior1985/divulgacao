@@ -42791,7 +42791,28 @@
         "em": "2026-12-30T14:01:52.201Z",
         "erro": null
       }
+    },
+    "carrossel-remedin-esqueceu-2026-12-30": {
+      "instagram": {
+        "status": "ok",
+        "id": "18120714422140810",
+        "url": "https://www.instagram.com/p/18120714422140810",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "remedin",
+        "temaId": "esqueceu",
+        "landingUrl": "https://remedin.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-remedin-esqueceu"
+        },
+        "em": "2026-12-30T16:01:58.122Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-30T14:01:52.201Z"
+  "atualizadoEm": "2026-12-30T16:01:58.122Z"
 }

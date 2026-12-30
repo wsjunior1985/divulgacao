@@ -7886,7 +7886,89 @@
         },
         "em": "2026-12-29T22:02:06.221Z"
       }
+    },
+    "2026-12-30-p0-vaidarquanto": {
+      "instagram": {
+        "status": "ok",
+        "id": "18194032351418925",
+        "url": "https://www.instagram.com/reel/18194032351418925",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-30T15:01:53.649Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "2274827973390509",
+        "url": "https://www.facebook.com/2274827973390509",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-30T15:01:59.809Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18664417888046171",
+        "url": "https://www.threads.net/@me/post/18664417888046171",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-30T15:02:56.554Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5vgtznnrj26",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5vgtznnrj26",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-30T15:03:01.316Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b351d28066df54c828cea76",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-vaidarquanto",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-30T15:03:04.650Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "kdvaTtsa5Ho",
+        "url": "https://www.youtube.com/shorts/kdvaTtsa5Ho",
+        "landingUrl": "https://vaidarquanto.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-vaidarquanto",
+        "privacidade": "public",
+        "playlistId": "PLHBwGrIM2lDk",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-vaidarquanto"
+        },
+        "em": "2026-12-30T15:03:06.803Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-29T22:02:06.221Z"
+  "atualizadoEm": "2026-12-30T15:03:06.803Z"
 }

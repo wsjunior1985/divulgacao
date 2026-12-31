@@ -43202,7 +43202,28 @@
         "em": "2026-12-31T11:01:43.599Z",
         "erro": null
       }
+    },
+    "carrossel-convertendo-sete-formas-2026-12-31": {
+      "instagram": {
+        "status": "ok",
+        "id": "18666797143030952",
+        "url": "https://www.instagram.com/p/18666797143030952",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "convertendo",
+        "temaId": "sete-formas",
+        "landingUrl": "https://convertendo.app.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "carrossel-convertendo-sete-formas"
+        },
+        "em": "2026-12-31T12:02:00.023Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-31T11:01:43.599Z"
+  "atualizadoEm": "2026-12-31T12:02:00.023Z"
 }

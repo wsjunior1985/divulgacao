@@ -8050,7 +8050,89 @@
         },
         "em": "2026-12-30T22:02:25.920Z"
       }
+    },
+    "2026-12-31-p0-papelzinho": {
+      "instagram": {
+        "status": "ok",
+        "id": "17917008942668906",
+        "url": "https://www.instagram.com/reel/17917008942668906",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-31T15:02:00.109Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1065954443189284",
+        "url": "https://www.facebook.com/1065954443189284",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-31T15:02:06.960Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "18666236917051470",
+        "url": "https://www.threads.net/@me/post/18666236917051470",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-31T15:03:03.348Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5xxd6fusx2g",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5xxd6fusx2g",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-31T15:03:08.988Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b366eafbb0f54f22dec6fdb",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-papelzinho",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-31T15:03:11.926Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "jYYDWdAx7qs",
+        "url": "https://www.youtube.com/shorts/jYYDWdAx7qs",
+        "landingUrl": "https://papelzinho.waldeapps.systems/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-papelzinho",
+        "privacidade": "public",
+        "playlistId": "PLIU2HhUzzWQA",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-papelzinho"
+        },
+        "em": "2026-12-31T15:03:15.181Z"
+      }
     }
   },
-  "atualizadoEm": "2026-12-30T22:02:25.920Z"
+  "atualizadoEm": "2026-12-31T15:03:15.181Z"
 }

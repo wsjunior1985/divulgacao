@@ -43460,7 +43460,65 @@
         "em": "2026-12-31T21:01:56.655Z",
         "erro": null
       }
+    },
+    "949-voutrocar-favoritos": {
+      "facebook": {
+        "status": "ok",
+        "id": "1293634587162251_122133371907435454",
+        "url": "https://www.facebook.com/1293634587162251_122133371907435454",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=facebook&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-voutrocar-favoritos-c8-v1",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-voutrocar-favoritos-c8-v1"
+        },
+        "em": "2026-12-31T23:00:47.796Z",
+        "erro": null
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17915582010670684",
+        "url": "https://www.threads.net/@me/post/17915582010670684",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=threads&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-voutrocar-favoritos-c8-v1",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-voutrocar-favoritos-c8-v1"
+        },
+        "em": "2026-12-31T23:01:27.397Z",
+        "erro": null
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n5ys2j23n52p",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n5ys2j23n52p",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=bluesky&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-voutrocar-favoritos-c8-v1",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-voutrocar-favoritos-c8-v1"
+        },
+        "em": "2026-12-31T23:01:29.149Z",
+        "erro": null
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b36decb1ce30ac4b7b9bdef",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://voutrocar.waldeapps.systems/?utm_source=x&utm_medium=social&utm_campaign=divulgacao-2026-12&utm_content=card-feed-voutrocar-favoritos-c8-v1",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "divulgacao-2026-12",
+          "content": "card-feed-voutrocar-favoritos-c8-v1"
+        },
+        "em": "2026-12-31T23:01:31.449Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2026-12-31T21:01:56.655Z"
+  "atualizadoEm": "2026-12-31T23:01:31.449Z"
 }

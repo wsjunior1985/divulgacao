@@ -43692,7 +43692,28 @@
         "em": "2027-01-01T11:01:51.902Z",
         "erro": null
       }
+    },
+    "carrossel-rifazinha-simulador-2027-01-01": {
+      "instagram": {
+        "status": "ok",
+        "id": "18142060600872757",
+        "url": "https://www.instagram.com/p/18142060600872757",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "rifazinha",
+        "temaId": "simulador",
+        "landingUrl": "https://rifazinha.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2027-01",
+          "content": "carrossel-rifazinha-simulador"
+        },
+        "em": "2027-01-01T12:02:01.033Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2027-01-01T11:01:51.902Z"
+  "atualizadoEm": "2027-01-01T12:02:01.033Z"
 }

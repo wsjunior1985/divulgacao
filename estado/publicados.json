@@ -43850,7 +43850,28 @@
         "em": "2027-01-01T17:02:00.759Z",
         "erro": null
       }
+    },
+    "carrossel-euquiz-qualquer-assunto-2027-01-01": {
+      "instagram": {
+        "status": "ok",
+        "id": "18063952148807714",
+        "url": "https://www.instagram.com/p/18063952148807714",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "euquiz",
+        "temaId": "qualquer-assunto",
+        "landingUrl": "https://euquiz.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2027-01",
+          "content": "carrossel-euquiz-qualquer-assunto"
+        },
+        "em": "2027-01-01T19:02:01.465Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2027-01-01T17:02:00.759Z"
+  "atualizadoEm": "2027-01-01T19:02:01.465Z"
 }

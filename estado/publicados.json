@@ -43929,7 +43929,28 @@
         "em": "2027-01-01T20:01:45.698Z",
         "erro": null
       }
+    },
+    "carrossel-voutrocar-favoritos-2027-01-01": {
+      "instagram": {
+        "status": "ok",
+        "id": "18594852403079626",
+        "url": "https://www.instagram.com/p/18594852403079626",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "voutrocar",
+        "temaId": "favoritos",
+        "landingUrl": "https://voutrocar.waldeapps.systems",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2027-01",
+          "content": "carrossel-voutrocar-favoritos"
+        },
+        "em": "2027-01-01T21:01:58.003Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2027-01-01T20:01:45.698Z"
+  "atualizadoEm": "2027-01-01T21:01:58.003Z"
 }

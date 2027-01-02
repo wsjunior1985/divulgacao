@@ -8378,7 +8378,89 @@
         },
         "em": "2027-01-01T22:03:06.374Z"
       }
+    },
+    "2027-01-02-p0-opalpiteiro": {
+      "instagram": {
+        "status": "ok",
+        "id": "18674724784002197",
+        "url": "https://www.instagram.com/reel/18674724784002197",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=instagram&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2027-01-02T15:01:36.222Z"
+      },
+      "facebook": {
+        "status": "ok",
+        "id": "1143093068819123",
+        "url": "https://www.facebook.com/1143093068819123",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=facebook&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "facebook",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2027-01-02T15:01:42.890Z"
+      },
+      "threads": {
+        "status": "ok",
+        "id": "17887049520651473",
+        "url": "https://www.threads.net/@me/post/17887049520651473",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=threads&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "threads",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2027-01-02T15:02:14.381Z"
+      },
+      "bluesky": {
+        "status": "ok",
+        "id": "at://did:plc:2zjket3tcn5gp65iip7sx6ng/app.bsky.feed.post/3n64y7k6yt522",
+        "url": "https://bsky.app/profile/waldeapps.bsky.social/post/3n64y7k6yt522",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=bluesky&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "bluesky",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2027-01-02T15:02:19.800Z"
+      },
+      "x": {
+        "status": "ok",
+        "id": "6b39117f57624d7ef76130b6",
+        "url": "https://publish.buffer.com/",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=x&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-opalpiteiro",
+        "utm": {
+          "source": "x",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2027-01-02T15:02:23.422Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "id": "gByfOT6-0p0",
+        "url": "https://www.youtube.com/shorts/gByfOT6-0p0",
+        "landingUrl": "https://opalpiteiro.app.br/?utm_source=youtube&utm_medium=social&utm_campaign=reels-ciclo-4&utm_content=video-9x16-opalpiteiro",
+        "privacidade": "public",
+        "playlistId": "PLbr6RENNSz-0",
+        "utm": {
+          "source": "youtube",
+          "medium": "social",
+          "campaign": "reels-ciclo-4",
+          "content": "video-9x16-opalpiteiro"
+        },
+        "em": "2027-01-02T15:02:26.156Z"
+      }
     }
   },
-  "atualizadoEm": "2027-01-01T22:03:06.374Z"
+  "atualizadoEm": "2027-01-02T15:02:26.156Z"
 }

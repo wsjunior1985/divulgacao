@@ -44182,7 +44182,28 @@
         "em": "2027-01-02T11:01:51.379Z",
         "erro": null
       }
+    },
+    "carrossel-barbarizando-agenda-online-2027-01-02": {
+      "instagram": {
+        "status": "ok",
+        "id": "18126606671467647",
+        "url": "https://www.instagram.com/p/18126606671467647",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "barbarizando",
+        "temaId": "agenda-online",
+        "landingUrl": "https://barbarizando.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2027-01",
+          "content": "carrossel-barbarizando-agenda-online"
+        },
+        "em": "2027-01-02T12:08:31.000Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2027-01-02T11:01:51.379Z"
+  "atualizadoEm": "2027-01-02T12:08:31.000Z"
 }

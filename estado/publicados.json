@@ -44340,7 +44340,28 @@
         "em": "2027-01-02T17:01:53.080Z",
         "erro": null
       }
+    },
+    "carrossel-gasonol-voz-na-bomba-2027-01-02": {
+      "instagram": {
+        "status": "ok",
+        "id": "18124512364974472",
+        "url": "https://www.instagram.com/p/18124512364974472",
+        "formato": "carrossel",
+        "slides": 7,
+        "tipo": "carrossel",
+        "appId": "gasonol",
+        "temaId": "voz-na-bomba",
+        "landingUrl": "https://gasonol.com.br",
+        "utm": {
+          "source": "instagram",
+          "medium": "social",
+          "campaign": "divulgacao-2027-01",
+          "content": "carrossel-gasonol-voz-na-bomba"
+        },
+        "em": "2027-01-02T19:02:06.201Z",
+        "erro": null
+      }
     }
   },
-  "atualizadoEm": "2027-01-02T17:01:53.080Z"
+  "atualizadoEm": "2027-01-02T19:02:06.201Z"
 }
